@@ -6,7 +6,7 @@
 # --------------------
 
 # Set theme
---theme="gruvbox-dark"
+--theme="Gruvbox Material Dark"
 
 # Style components to display:
 # numbers  → show line numbers
@@ -21,9 +21,6 @@
 # --------------------------
 # Whitespace & Line Control
 # --------------------------
-
-# Squeeze multiple empty lines into one.
---squeeze-blank
 
 # Limit the maximum number of consecutive blank lines.
 --squeeze-limit=2
