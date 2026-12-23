@@ -1,24 +1,41 @@
 # kitty
 
-[kitty](https://github.com/kovidgoyal/kitty/) is a terminal emulator, it is
-extremely fast, convenient, customizable. The most important thing for me is
-that it supports tabs, tiles and image preview. Also this emulator is fully
-customizable.
+[kitty](https://github.com/kovidgoyal/kitty/) is a fast, GPU-rendered
+terminal emulator, extremely customizable. It supports tabs, tiling and
+inline image previews.
 
-You can execute kitty, using the `Win+Return` hotkey.
+Launch it with the `Win+Return` hotkey, or run `kitty` from anywhere —
+it is also used as the Waybar `$term` and opens in a floating window
+via `kitty --class=floating_waybar`.
 
 ![kitty](kitty-full.png "kitty")
 
+## Configuration
+
+Main choices in
+[`kitty.conf`](../kitty.conf):
+
+- **Font**: JetBrains Mono 12.5, with ligatures enabled.
+- **Palette**: the Gruvbox Material Dark Soft colors, with
+  `background #32302f` and `foreground #d4be98`.
+- **Wayland**: `linux_display_server Wayland` for native rendering.
+- **Transparency**: `background_opacity 0.95`, so the desktop background
+  barely shows through.
+- **Remote control**: `allow_remote_control` on a unix socket
+  (`unix:@mykitty`), used by the desktop scripts to open kitty windows.
+- **Tabs & windows**: full keybindings below.
+
 ## Hotkeys
 
-I tried to configure the hotkeys in the style of my sway configuration and
-added some vim-like hotkeys.
+The keys are configured in the style of my sway config, with some
+vim-like additions. `mod` is `ctrl+shift` (`kitty_mod`), which works
+even inside Sway where plain `ctrl`/`shift` combos are reserved.
 
 | Function                  | Hotkey              |
 |---------------------------|---------------------|
 | mod                       | ctrl+shift          |
-| Copy text to clipboard    | mod+Shift+c         |
-| Paste text from clipboard | mod+Shift+v         |
+| Copy text to clipboard    | mod+c               |
+| Paste text from clipboard | mod+v               |
 | Scroll line up            | mod+up, mod+k       |
 | Scroll line down          | mod+down, mod+j     |
 | Scroll page up            | mod+page_up         |
