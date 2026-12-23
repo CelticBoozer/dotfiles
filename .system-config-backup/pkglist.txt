@@ -97,6 +97,7 @@ mpv
 msmtp-mta
 mtpfs
 nano
+nautilus
 navi
 neovim
 net-tools
@@ -134,6 +135,7 @@ python-pipx
 python-pymupdf
 python-pystray
 python-requests
+python-service-identity
 python-shtab
 qbittorrent
 qemu-desktop
@@ -157,6 +159,7 @@ sway-contrib
 swaybg
 swayidle
 swaync
+syncplay
 telegram-desktop
 termusic
 texinfo

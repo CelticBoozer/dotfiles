@@ -293,6 +293,9 @@ x-scheme-handler/discord=vesktop.desktop
 x-scheme-handler/about=firefox-developer-edition.desktop
 x-scheme-handler/unknown=firefox-developer-edition.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
+x-scheme-handler/hyperbeam=hyperbeam.desktop
+x-scheme-handler/insomnia=insomnia.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 
 [Added Associations]
 x-scheme-handler/tg=userapp-Telegram Desktop-32KTR1.desktop;userapp-Telegram Desktop-KWPCW1.desktop;

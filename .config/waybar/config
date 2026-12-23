@@ -2,6 +2,7 @@
   "layer": "top",
   "position": "top",
   "height": 12,
+
   "modules-left": [
     "sway/workspaces",
     "custom/arrow-dark-on-light-right",
@@ -13,7 +14,11 @@
     "custom/arrow-light-on-bg-right",
     "sway/mode"
   ],
-  "modules-center": ["clock"],
+
+  "modules-center": [
+    "clock"
+  ],
+
   "modules-right": [
     "custom/arrow-dark-on-bg-left",
     "pulseaudio",
@@ -68,7 +73,7 @@
       "updated": "󰂪"
     },
     "on-click": "kitty --class=floating_waybar -e ~/.bin/upgrade-system.sh",
-    "exec-if": "which waybar-module-pacman-updates",
+    "exec-if": "command -v waybar-module-pacman-updates",
     "exec": "waybar-module-pacman-updates"
   },
 
@@ -106,19 +111,26 @@
     "scroll-step": 1,
     "format": "{volume}% {icon} {format_source}",
     "format-bluetooth": "{volume}% <span foreground='#7daea3'>󰗾</span> {format_source}",
-    "format-bluetooth-muted": " <span foreground='#ea6962'>󰗿 {format_source}</span>",
+    "format-bluetooth-muted": "<span foreground='#ea6962'>󰗿 {format_source}</span>",
     "format-muted": "<span foreground='#ea6962'></span> {format_source}",
     "format-source": "",
-    "format-source-muted": " <span foreground='#ea6962'></span>",
+    "format-source-muted": "<span foreground='#ea6962'></span>",
     "format-icons": {
       "headphone": "",
       "headset": "",
-      "default": ["", "", ""]
+      "default": [
+        "",
+        "",
+        ""
+      ]
     },
     "tooltip": false,
     "on-click": "kitty --class=floating_waybar -e pulsemixer",
     "on-click-right": "easyeffects",
-    "ignored-sinks": ["Easy Effects Sink", "Monitor of Easy Effects Sink"]
+    "ignored-sinks": [
+      "Easy Effects Sink",
+      "Monitor of Easy Effects Sink"
+    ]
   },
 
   "network": {
@@ -153,7 +165,6 @@
     "on-click": "kitty --class=floating_waybar -e sysz"
   },
 
-
   "bluetooth": {
     "format": "󰂯 ",
     "format-disabled": "󰂲",
@@ -176,13 +187,21 @@
     "tooltip": false,
     "critical-threshold": 80,
     "format": "{temperatureC}°{icon}",
-    "format-icons": ["", "", ""]
+    "format-icons": [
+      "",
+      "",
+      ""
+    ]
   },
 
   "backlight": {
     "tooltip": false,
     "format": "{percent}% {icon}",
-    "format-icons": ["󰃞", "󰃟", "󰃠"]
+    "format-icons": [
+      "󰃞",
+      "󰃟",
+      "󰃠"
+    ]
   },
 
   "battery": {
@@ -194,7 +213,18 @@
     },
     "format": "{capacity}% {icon}",
     "format-charging": "{capacity}% 󰂄",
-    "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
+    "format-icons": [
+      "󰁺",
+      "󰁻",
+      "󰁼",
+      "󰁽",
+      "󰁾",
+      "󰁿",
+      "󰂀",
+      "󰂁",
+      "󰂂",
+      "󰁹"
+    ]
   },
 
   "sway/language": {
@@ -216,7 +246,7 @@
       "dnd-inhibited-none": "<span foreground='#ea6962'></span>"
     },
     "return-type": "json",
-    "exec-if": "which swaync-client",
+    "exec-if": "command -v swaync-client",
     "exec": "swaync-client -swb",
     "on-click": "swaync-client -t -sw",
     "on-click-right": "swaync-client -d -sw",

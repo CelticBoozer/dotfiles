@@ -8,7 +8,6 @@ let mapleader ="\"
 " Clipboard & Editing behavior
 set clipboard=unnamedplus      " Use system clipboard
 set scrolloff=10               " Keep 10 lines visible above/below cursor
-set ideaput                    " Use IDE's paste handling
 set ideajoin                   " Use IDE's line join handling
 set notimeout                  " Disable timeout for mappings
 
@@ -76,24 +75,24 @@ let g:WhichKeyDesc_surround_visual = "S Surround visual selection"
 " ==================================================================================================
 
 " --- General Window/Buffer Navigation ---
-nnoremap <C-h> <C-w>h
-nnoremap <C-j> <C-w>j
-nnoremap <C-k> <C-w>k
-nnoremap <C-l> <C-w>l
+nmap <C-h> <C-w>h
+nmap <C-j> <C-w>j
+nmap <C-k> <C-w>k
+nmap <C-l> <C-w>l
 
 " --- Tab Navigation (Replaces standard H/L) ---
 " Use H and L to switch between editor tabs
-nnoremap L :action NextTab<CR>
-nnoremap H :action PreviousTab<CR>
+nmap L <Action>(NextTab)
+nmap H <Action>(PreviousTab)
 
 " --- Recent Files ---
 let g:WhichKeyDesc_recent = "<leader><leader> Recent files"
-map <leader><leader> <Action>(RecentFiles)
+nmap <leader><leader> <Action>(RecentFiles)
 
 " --- General Actions ---
-map <C-q> <Action>(CloseContent)
+nmap <C-q> <Action>(CloseContent)
 imap <C-q> <Action>(CloseContent)
-map U <Action>(Redo)
+nmap U <Action>(Redo)
 nnoremap Q @q  " Enable macros with Q
 
 " ==================================================================================================
@@ -108,13 +107,12 @@ let g:WhichKeyDesc_motion = "<leader>m EasyMotion menu"
 
 let g:WhichKeyDesc_easymotion_s = "<leader>ms Jump to character (2 chars)"
 nmap <leader>ms <Plug>(easymotion-s2)
-vmap <leader>ms <Plug>(easymotion-s2)
 
 let g:WhichKeyDesc_easymotion_j = "<leader>mj Jump line down"
-map <leader>mj <Plug>(easymotion-j)
+nmap <leader>mj <Plug>(easymotion-j)
 
 let g:WhichKeyDesc_easymotion_k = "<leader>mk Jump line up"
-map <leader>mk <Plug>(easymotion-k)
+nmap <leader>mk <Plug>(easymotion-k)
 
 " ==================================================================================================
 " GROUP: Tool Windows (<leader>t...)
@@ -122,37 +120,37 @@ map <leader>mk <Plug>(easymotion-k)
 let g:WhichKeyDesc_tool = "<leader>t Tool window menu"
 
 let g:WhichKeyDesc_tool_file = "<leader>te File explorer"
-map <leader>te <Action>(ActivateProjectToolWindow)
+nmap <leader>te <Action>(ActivateProjectToolWindow)
 
 let g:WhichKeyDesc_tool_terminal = "<leader>tt Terminal window"
-map <leader>tt <Action>(ActivateTerminalToolWindow)
+nmap <leader>tt <Action>(ActivateTerminalToolWindow)
 
 let g:WhichKeyDesc_tool_git = "<leader>tg Git window"
-map <leader>tg <Action>(ActivateVersionControlToolWindow)
+nmap <leader>tg <Action>(ActivateVersionControlToolWindow)
 
 let g:WhichKeyDesc_tool_commit = "<leader>tc Commit window"
-map <leader>tc <Action>(ActivateCommitToolWindow)
+nmap <leader>tc <Action>(ActivateCommitToolWindow)
 
 let g:WhichKeyDesc_tool_problem = "<leader>tl Problems window"
-map <leader>tl <Action>(ActivateProblemsViewToolWindow)
+nmap <leader>tl <Action>(ActivateProblemsViewToolWindow)
 
 let g:WhichKeyDesc_tool_run = "<leader>tr Run window"
-map <leader>tr <Action>(ActivateRunToolWindow)
+nmap <leader>tr <Action>(ActivateRunToolWindow)
 
 let g:WhichKeyDesc_tool_database = "<leader>tb Database window"
-map <leader>tb <Action>(ActivateDatabaseToolWindow)
+nmap <leader>tb <Action>(ActivateDatabaseToolWindow)
 
 let g:WhichKeyDesc_tool_structure = "<leader>to Outline structure window"
-map <leader>to <Action>(ActivateStructureToolWindow)
+nmap <leader>to <Action>(ActivateStructureToolWindow)
 
 let g:WhichKeyDesc_tool_maven = "<leader>tm Maven window"
-map <leader>tm <Action>(ActivateMavenToolWindow)
+nmap <leader>tm <Action>(ActivateMavenToolWindow)
 
 let g:WhichKeyDesc_tool_checkstyle = "<leader>ts Checkstyle window"
-map <leader>ts <Action>(ActivateCheckStyleToolWindow)
+nmap <leader>ts <Action>(ActivateCheckStyleToolWindow)
 
 let g:WhichKeyDesc_tool_debug = "<leader>td Debug window"
-map <leader>td <Action>(ActivateDebugToolWindow)
+nmap <leader>td <Action>(ActivateDebugToolWindow)
 
 " ==================================================================================================
 " GROUP: Search & GoTo (g... / <leader>f...)
@@ -162,31 +160,31 @@ let g:WhichKeyDesc_search = "<leader>f Search"
 
 " Search Everywhere
 let g:WhichKeyDesc_search_all = "<leader>ff Search everywhere"
-map <leader>ff <action>(SearchEverywhere)
+nmap <leader>ff <Action>(SearchEverywhere)
 
 " Search References / Usages
 let g:WhichKeyDesc_search_references = "<leader>fr Search references"
-map <leader>fr <Action>(ShowUsages)
+nmap <leader>fr <Action>(ShowUsages)
 
 " Go To Definitions
 let g:WhichKeyDesc_go_to_declaration = "gd Go to declaration"
-map gd <Action>(GotoDeclaration)
+nmap gd <Action>(GotoDeclaration)
 
 let g:WhichKeyDesc_go_to_type_declaration = "gy Go to type declaration"
-map gy <Action>(GotoTypeDeclaration)
+nmap gy <Action>(GotoTypeDeclaration)
 
 let g:WhichKeyDesc_go_to_implementation = "gi Go to implementation"
-map gi <Action>(GotoImplementation)
+nmap gi <Action>(GotoImplementation)
 
 let g:WhichKeyDesc_go_to_test = "gs Go to test"
-map gs <Action>(GotoTest)
+nmap gs <Action>(GotoTest)
 
 " Navigate Back/Forward in history
 let g:WhichKeyDesc_go_to_back = "gb Go back"
-map gb <Action>(Back)
+nmap gb <Action>(Back)
 
 let g:WhichKeyDesc_go_to_forward = "gn Go forward"
-map gn <Action>(Forward)
+nmap gn <Action>(Forward)
 
 " ==================================================================================================
 " GROUP: Execution & Debug (<leader>e...)
@@ -194,23 +192,23 @@ map gn <Action>(Forward)
 let g:WhichKeyDesc_execution = "<leader>e Execution menu"
 
 let g:WhichKeyDesc_execution_run = "<leader>er Run"
-map <leader>er <Action>(Run)
+nmap <leader>er <Action>(Run)
 
 let g:WhichKeyDesc_execution_run_config = "<leader>eR Choose run configuration"
-map <leader>eR <Action>(ChooseRunConfiguration)
+nmap <leader>eR <Action>(ChooseRunConfiguration)
 
 let g:WhichKeyDesc_execution_run_class = "<leader>ec Run current class"
-map <leader>ec <Action>(RunClass)
+nmap <leader>ec <Action>(RunClass)
 
 let g:WhichKeyDesc_execution_stop = "<leader>es Stop"
-map <leader>es <Action>(Stop)
+nmap <leader>es <Action>(Stop)
 
 let g:WhichKeyDesc_execution_run_debug = "<leader>ed Run in debug mode"
-map <leader>ed <Action>(Debug)
+nmap <leader>ed <Action>(Debug)
 
 " Breakpoints
 let g:WhichKeyDesc_debug_add_breakpoint = "<leader>b Add Breakpoint"
-map <leader>b <Action>(ToggleLineBreakpoint)
+nmap <leader>b <Action>(ToggleLineBreakpoint)
 
 " ==================================================================================================
 " GROUP: Refactoring (<leader>r...)
@@ -218,16 +216,16 @@ map <leader>b <Action>(ToggleLineBreakpoint)
 let g:WhichKeyDesc_refactor = "<leader>r Refactor menu"
 
 let g:WhichKeyDesc_refactor_rename = "<leader>rn Rename element"
-map <leader>rn <Action>(RenameElement)
+nmap <leader>rn <Action>(RenameElement)
 
 let g:WhichKeyDesc_refactor_reformat_code = "<leader>rf Reformat code"
-map <leader>rf <Action>(ReformatCode)
+nmap <leader>rf <Action>(ReformatCode)
 
-let g:WhichKeyDesc_refactor_reformat_code = "<leader>rF Reformat code"
-map <leader>rF <Action>(ShowReformatFileDialog)
+let g:WhichKeyDesc_refactor_reformat_code_dialog = "<leader>rF Reformat code dialog"
+nmap <leader>rF <Action>(ShowReformatFileDialog)
 
 let g:WhichKeyDesc_refactor_action_list = "<leader>rr Actions list"
-map <leader>rr <Action>(Refactorings.QuickListPopupAction)
+nmap <leader>rr <Action>(Refactorings.QuickListPopupAction)
 
 " ==================================================================================================
 " GROUP: Code Actions & Intentions (<leader>a...)
@@ -235,10 +233,10 @@ map <leader>rr <Action>(Refactorings.QuickListPopupAction)
 let g:WhichKeyDesc_action = "<leader>a Actions"
 
 let g:WhichKeyDesc_action_context = "<leader>aa Show intention actions"
-map <leader>aa <action>(ShowIntentionActions)
+nmap <leader>aa <Action>(ShowIntentionActions)
 
 let g:WhichKeyDesc_action_generate = "<leader>ag Generate"
-map <leader>ag <action>(Generate)
+nmap <leader>ag <Action>(Generate)
 
 " ==================================================================================================
 " GROUP: Comments (<leader>c...)
@@ -246,10 +244,10 @@ map <leader>ag <action>(Generate)
 let g:WhichKeyDesc_comment = "<leader>c Comment"
 
 let g:WhichKeyDesc_comment_line = "<leader>cc Comment line"
-map <leader>cc <Action>(CommentByLineComment)
+nmap <leader>cc <Action>(CommentByLineComment)
 
 let g:WhichKeyDesc_comment_block = "<leader>cb Comment block"
-map <leader>cb <Action>(CommentByBlockComment)
+nmap <leader>cb <Action>(CommentByBlockComment)
 
 " ==================================================================================================
 " GROUP: Windows, Splits & Tabs (<leader>w...)
@@ -258,21 +256,21 @@ let g:WhichKeyDesc_split = "<leader>w Window and tab management"
 
 " --- Splits ---
 let g:WhichKeyDesc_split_vertically = "<leader>ws Split vertically"
-map <leader>ws <Action>(SplitVertically)
+nmap <leader>ws <Action>(SplitVertically)
 
 let g:WhichKeyDesc_split_horizontally = "<leader>wS Split horizontally"
-map <leader>wS <Action>(SplitHorizontally)
+nmap <leader>wS <Action>(SplitHorizontally)
 
 " --- Tabs Management ---
 let g:WhichKeyDesc_window_close = "<leader>wq Close current tab"
-nnoremap <leader>wq :action CloseContent<CR>
+nmap <leader>wq <Action>(CloseContent)
 
 let g:WhichKeyDesc_window_close_others = "<leader>wQ Close other tabs"
-nnoremap <leader>wQ :action CloseAllEditorsButActive<CR>
+nmap <leader>wQ <Action>(CloseAllEditorsButActive)
 
 let g:WhichKeyDesc_window_undo = "<leader>wu Reopen closed tab"
-nnoremap <leader>wu :action ReopenClosedTab<CR>
+nmap <leader>wu <Action>(ReopenClosedTab)
 
 " --- Window Actions ---
 let g:WhichKeyDesc_window_maximize = "<leader>wm Maximize current window"
-nnoremap <leader>wm <Action>(HideAllWindows)
+nmap <leader>wm <Action>(HideAllWindows)
