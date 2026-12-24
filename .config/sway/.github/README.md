@@ -26,7 +26,7 @@ Files list:
 | Function                                          | Hotkey              |
 |---------------------------------------------------|---------------------|
 | mod                                               | Win                 |
-| Execute term                                      | mod+Return          |
+| Execute terminal                                  | mod+Return          |
 | Kill container                                    | mod+Shift+q         |
 | Execute rofi                                      | mod+d               |
 | Reload sway                                       | mod+Shift+r         |
@@ -48,7 +48,6 @@ Files list:
 | Layout container in current split mode            | mod+e               |
 | Full-screen container                             | mod+f               |
 | Make container floating                           | mod+Shift+space     |
-| Reload sway config                                | mod+Shift+c         |
 | Focus between floating and not                    | mod+space           |
 | Focus on parent container                         | mod+a               |
 | Focus on child container                          | mod+Shift+a         |
@@ -58,7 +57,7 @@ Files list:
 | Screenshot select area                            | Print               |
 | Screenshot current container                      | mod+Print           |
 | Screenshot current workspace                      | mod+Shift+Print     |
-| Execute nnn file manager                          | mod+t               |
+| Execute yazi file manager                           | mod+t               |
 | Execute cool-retro-term                           | mod+Shift+Return    |
 | Execute swaylock                                  | mod+Escape          |
 | Execute SwayNC notification panel                 | mod+n               |
