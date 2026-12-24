@@ -28,8 +28,8 @@ Some plugins have an intended behavior when you click on them with the mouse.
 - pacman-update:
   - Left-click to run the sysupg script, to upgrade system.
 - clock:
-  - Left-click to change the mode to date.
-  - Riht-click to run the tatuin.
+  - Middle-click to change the mode to date.
+  - Right-click to run the tatuin.
 - pulseaudio:
   - Left-click to run the pulsemixer.
   - Right-click to run the easyeffects.
@@ -40,7 +40,7 @@ Some plugins have an intended behavior when you click on them with the mouse.
   - Left-click to run the btop.
   - Right-click to run the lazyjournal.
 - bluetooth:
-  -Left-click to run the rofi-bluetooth.
+  - Left-click to run the rofi-bluetooth.
 - memory:
   - Left-click to run the sysz.
 - backlight:
