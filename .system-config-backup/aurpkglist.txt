@@ -18,6 +18,7 @@ luajit-tiktoken-bin
 millennium-bin
 mpv-modernz
 ms-sys
+musikcube-bin
 openrgb-plugin-effects
 pacnews-neovim-git
 paru
@@ -38,6 +39,7 @@ rofi-bluetooth-git
 rofi-power-menu
 sniprun
 softethervpn-client-manager
+supersonic
 swaykbdd
 swaylock-effects
 swayosd-git

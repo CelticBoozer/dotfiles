@@ -93,12 +93,14 @@ man-db
 man-pages
 maven
 mdadm
+mpd
 mpv
 msmtp-mta
 mtpfs
 nano
 nautilus
 navi
+ncmpcpp
 neovim
 net-tools
 netctl

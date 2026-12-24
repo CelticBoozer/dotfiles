@@ -55,7 +55,7 @@ window {
 scrollbar {
   enabled:           true;
   background-color:  #252423;
-  handle-color:      #3c3836;
+  handle-color:      #504945;
   border-color:      #000000;
 }
 
@@ -95,7 +95,7 @@ element-text, button, listview {
    Selected Item Highlight
    ------------------------ */
 element.selected {
-  background-color: #665c54;
+  background-color: #504945;
 }
 
 /* ----------------

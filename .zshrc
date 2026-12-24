@@ -44,3 +44,4 @@ export HISTSIZE=50000
 export SAVEHIST=50000
 export TERMCMD='kitty -e "terminal filechooser"'
 ___MY_VMOPTIONS_SHELL_FILE="${HOME}/.jetbrains.vmoptions.sh"; if [ -f "${___MY_VMOPTIONS_SHELL_FILE}" ]; then . "${___MY_VMOPTIONS_SHELL_FILE}"; fi
+export CLAUDE_CODE_TMPDIR=/home/celtic/.cache/claude-tmp
