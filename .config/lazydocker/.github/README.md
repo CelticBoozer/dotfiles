@@ -1,8 +1,10 @@
 # lazydocker
 
-Configuration for [lazydocker](https://github.com/jesseduffield/lazydocker)
-customized using the Gruvbox Material Dark Soft color scheme from `STYLE.md`.
+[lazydocker](https://github.com/jesseduffield/lazydocker) is a simple terminal UI
+for docker and docker-compose, offering a fast and easy way to manage containers,
+images, volumes, and networks.
 
-## Features
+## Theme
 
-- Custom hex theme aligned with `STYLE.md` rules.
+The theme follows the Gruvbox Material Dark Soft palette used throughout this
+setup, ensuring visual consistency across terminal applications.
