@@ -25,11 +25,11 @@ body {
   --gap: 12px; /* spacing between panels */
   --divider-thickness: 4px; /* thickness of unread messages divider and highlighted message borders */
   --border-thickness: 2px; /* thickness of borders around main panels. DOES NOT AFFECT OTHER BORDERS */
-  --border-hover-transition: 0.2s ease; /* transition for borders when hovered */
+  --border-hover-transition: 0s !important; /* instant terminal-like feel */
 
   /* animation/transition options */
   --animations: on; /* off: disable animations/transitions, on: enable animations/transitions */
-  --list-item-transition: 0.2s ease; /* transition for list items */
+  --list-item-transition: 0s !important; /* transition for list items */
   --dms-icon-svg-transition: 0.4s ease; /* transition for the dms icon */
 
   /* top bar options */
@@ -193,3 +193,41 @@ body {
 
   --orange: #e78a4e;
 }
+
+/* Advanced TUI Refinements */
+
+/* TUI Blocky Scrollbar */
+::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-4) !important;
+  border-left: 1px solid var(--bg-3) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-2) !important;
+  border-radius: 0px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange) !important;
+}
+
+/* UI Cleaning: Hide Nitro tab, Gift button, and Sticker button */
+[aria-label="Send a gift"],
+[aria-label="Open sticker picker"],
+[aria-label="Open GIF picker"],
+a[href="/nitro"] {
+  display: none !important;
+}
+
+/* Strict square corners across popups & tooltips */
+*,
+*::before,
+*::after {
+  border-radius: 0px !important;
+}
+
