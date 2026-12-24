@@ -9,17 +9,17 @@
    Root Variables
    ---------------*/
 :root {
-  --cc-bg: rgba(37, 36, 35, 0.8);
+  --cc-bg: rgba(37, 36, 35, 0.8); /* bg-hard */
   --noti-border-color: rgba(37, 36, 35, 0.15);
-  --noti-bg: 50, 48, 47;
+  --noti-bg: #32302f; /* bg-soft */
   --noti-bg-alpha: 0.8;
-  --noti-bg-darker: rgb(37, 36, 35);
-  --noti-bg-hover: rgb(60, 56, 54);
-  --noti-bg-focus: rgba(80, 73, 69, 0.6);
-  --noti-close-bg: rgba(80, 73, 69, 0.6);
-  --noti-close-bg-hover: rgba(234, 105, 98, 0.8);
-  --text-color: rgb(212, 190, 152);
-  --text-color-disabled: rgb(124, 111, 100);
+  --noti-bg-darker: #252423; /* bg-hard */
+  --noti-bg-hover: #3c3836; /* bg1 */
+  --noti-bg-focus: rgba(80, 73, 69, 0.6); /* bg2 */
+  --noti-close-bg: rgba(80, 73, 69, 0.6); /* bg2 */
+  --noti-close-bg-hover: rgba(234, 105, 98, 0.8); /* red */
+  --text-color: #d4be98; /* fg */
+  --text-color-disabled: #928374; /* gray */
   --notification-icon-size: 64px;
   --notification-app-icon-size: calc(var(--notification-icon-size) / 3);
   --notification-group-icon-size: 32px;
@@ -68,7 +68,7 @@
   border: 1px solid var(--noti-border-color);
   padding: 0;
   transition: background 0.15s ease-in-out;
-  background: rgba(var(--noti-bg), var(--noti-bg-alpha));
+  background: alpha(var(--noti-bg), var(--noti-bg-alpha));
 }
 
 /* ------------------------
@@ -198,7 +198,7 @@
   font-size: 15px;
   font-weight: normal;
   background: transparent;
-  color: var(--text-color);
+  color: alpha(var(--text-color), 0.7);
   text-shadow: none;
 }
 
@@ -259,7 +259,7 @@
   .inline-reply
   .inline-reply-button {
   margin-left: 4px;
-  background: rgba(var(--noti-bg), var(--noti-bg-alpha));
+  background: alpha(var(--noti-bg), var(--noti-bg-alpha));
   border: 1px solid var(--noti-border-color);
   border-radius: 12px;
   color: var(--text-color);
@@ -348,7 +348,7 @@
 }
 
 .notification-group.collapsed .notification-row .notification {
-  background-color: rgba(var(--noti-bg), 1);
+  background-color: var(--noti-bg);
 }
 
 /* -----------------------
