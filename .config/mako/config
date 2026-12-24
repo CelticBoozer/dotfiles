@@ -16,9 +16,10 @@ on-button-right=dismiss-all
 # --------------
 # Style options
 # --------------
-font=Cantarell 10
+font=JetBrains Mono Regular 10
 background-color=#252423
 text-color=#d4be98
+border-color=#32302f
 width=300
 height=100
 margin=10
