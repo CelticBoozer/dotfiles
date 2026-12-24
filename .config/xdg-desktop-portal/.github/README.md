@@ -15,6 +15,7 @@ org.freedesktop.impl.portal.FileChooser=termfilechooser
 ```
 
 This routes all file chooser dialogs to
-`xdg-desktop-portal-termfilechooser`, which opens
-[yazi](../xdg-desktop-portal-termfilechooser) inside
-[kitty](../../kitty).
+[termfilechooser](../../xdg-desktop-portal-termfilechooser/.github/README.md),
+which opens a terminal file manager
+([yazi](../../yazi/.github/README.md)) inside
+[kitty](../../kitty/.github/README.md).
