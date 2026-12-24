@@ -1,0 +1,23 @@
+# lazydocker config
+# Generated with theme colors from STYLE.md
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#a9b665"
+      - "bold"
+    inactiveBorderColor:
+      - "#928374"
+    selectedLineBgColor:
+      - "#504945"
+    cherryPickedCommitBgColor:
+      - "#d8a657"
+    cherryPickedCommitFgColor:
+      - "#32302f"
+    unstagedChangesColor:
+      - "#ea6962"
+    defaultFgColor:
+      - "#d4be98"
+
+# Add custom bindings or adjustments as needed
+# Keep configuration minimal and surgical.

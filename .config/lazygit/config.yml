@@ -6,10 +6,17 @@
 ---
 gui:
   nerdFontsVersion: "3"
+  theme:
+    activeBorderColor: ["#a9b665", "bold"]
+    inactiveBorderColor: ["#928374"]
+    selectedLineBgColor: ["#504945"]
+    cherryPickedCommitBgColor: ["#d3869b"]
+    cherryPickedCommitFgColor: ["#d4be98"]
+    unstagedChangeColor: ["#ea6962"]
+
 customCommands:
   - key: "C"
-    command: 'git commit -m "{{ .Form.Type }}{{if .Form.Scopes}}({{ .Form.Scopes }}){{end}}{{if eq .Form.Breaking
-      `yes`}}!{{end}}: {{ .Form.Description }}"'
+    command: 'git commit -m "{{ .Form.Type }}{{if .Form.Scopes}}({{ .Form.Scopes }}){{end}}{{if eq .Form.Breaking `yes`}}!{{end}}: {{ .Form.Description }}"'
     description: "commit with commitizen"
     context: "files"
     prompts:
@@ -27,8 +34,7 @@ customCommands:
             description: "Documentation only changes"
             value: "docs"
           - name: "Styles"
-            description: "Changes that do not affect the meaning of the code (white-space, formatting,
-              missing semi-colons, etc)"
+            description: "Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)"
             value: "style"
           - name: "Code Refactoring"
             description: "A code change that neither fixes a bug nor adds a feature"
@@ -40,13 +46,10 @@ customCommands:
             description: "Adding missing tests or correcting existing tests"
             value: "test"
           - name: "Builds"
-            description: >
-              Changes that affect the build system or external dependencies (example scopes: gulp, broccoli,
-              npm) #magic___^_^___line
+            description: "Changes that affect the build system or external dependencies"
             value: "build"
           - name: "Continuous Integration"
-            description: "Changes to our CI configuration files and scripts (example scopes: Travis, Circle,
-              BrowserStack, SauceLabs)"
+            description: "Changes to our CI configuration files and scripts"
             value: "ci"
           - name: "Chores"
             description: "Other changes that don't modify src or test files"
@@ -72,5 +75,5 @@ customCommands:
             value: "yes"
       - type: "confirm"
         title: "Is the commit message correct?"
-        body: "{{ .Form.Type }}{{if .Form.Scopes}}({{ .Form.Scopes }}){{end}}{{if eq .Form.Breaking `yes`}}!{{end}}:
-          {{ .Form.Description }}"
+        body: "{{ .Form.Type }}{{if .Form.Scopes}}({{ .Form.Scopes }}){{end}}{{if eq .Form.Breaking `yes`}}!{{end}}: {{ .Form.Description }}"
+

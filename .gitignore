@@ -17,6 +17,7 @@
 !.config/imv/
 !.config/kanshi/
 !.config/kitty/
+!.config/lazydocker/
 !.config/lazygit/
 !.config/mako/
 !.config/mimeapps.list
@@ -47,6 +48,8 @@
 !.config/vesktop/themes/
 !.config/waybar/
 !.config/wob/
+!.config/wireplumber/
+!.config/wireplumber/.github/
 !.config/xdg-desktop-portal/
 !.config/xdg-desktop-portal-termfilechooser/
 !.config/yazi/
