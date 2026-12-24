@@ -4,4 +4,4 @@ save_filename_format=%Y%m%d-%H%M%S.png
 show_panel=true
 line_size=3
 text_size=14
-text_font=Hack
+text_font=JetBrains Mono Regular 14
