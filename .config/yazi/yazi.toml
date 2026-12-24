@@ -35,9 +35,6 @@ scrolloff = 10
 # Mouse events to capture
 mouse_events = ["click", "scroll"]
 
-# Format string for the title bar
-title_format = ""
-
 
 [preview]
 # Wrap long lines
@@ -62,15 +59,16 @@ image_quality = 50
 
 [opener]
 # Opener to use for opening files
-play_video = [{ run = "mpv %s", orphan = true, for = "unix" }]
-play_music = [{ run = "strawberry %s", orphan = true, for = "unix" }]
-edit = [{ run = "kitty -e $EDITOR %s", orphan = true, for = "unix" }]
-open = [{ run = "xdg-open %s", desc = "Open" }]
+play_video = [{ run = "mpv %s", desc = "mpv", orphan = true, for = "unix" }]
+play_music = [{ run = "kitty -e termusic %s", desc = "termusic", orphan = true, for = "unix" }]
+edit = [{ run = "kitty -e $EDITOR %s", desc = "nvim", orphan = true, for = "unix" }]
+view = [{ run = "kitty -e bat --paging=always %s", desc = "bat", orphan = true, for = "unix" }]
+open = [{ run = "xdg-open %s", desc = "xdg-open" }]
 
 [open]
 rules = [
-  { mime = "text/*", use = "edit" },
-  { mime = "video/*", use = "play_video" },
-  { mime = "audio/*", use = "play_music" },
-  { mime = "*", use = "open" },
+  { mime = "text/*", use = ["edit", "view", "open"] },
+  { mime = "video/*", use = ["play_video", "open"] },
+  { mime = "audio/*", use = ["play_music", "open"] },
+  { mime = "*", use = ["open", "edit"] },
 ]

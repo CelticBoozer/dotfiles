@@ -4,10 +4,6 @@
 [mgr]
 cwd = { fg = "cyan" }
 
-# Hover States
-hovered = { reversed = true }
-preview_hovered = { underline = false }
-
 # Search Highlighting
 find_keyword = { fg = "yellow", bold = true, italic = true, underline = true }
 find_position = { fg = "magenta", bg = "reset", bold = true, italic = true }
@@ -44,16 +40,16 @@ sep_outer = { open = "", close = "" }
 # Mode Style
 # -----------
 [mode]
-normal_main = { fg = "darkgray", bg = "#a89984", bold = true }
-normal_alt = { fg = "white", bg = "#665c54", bold = true }
-select_main = { fg = "darkgray", bg = "red", bold = true }
-select_alt = { fg = "white", bg = "#665c54", bold = true }
+normal_main = { fg = "#32302f", bg = "#a89984", bold = true }
+normal_alt = { fg = "#d4be98", bg = "#665c54", bold = true }
+select_main = { fg = "#32302f", bg = "#ea6962", bold = true }
+select_alt = { fg = "#d4be98", bg = "#665c54", bold = true }
 
 # -----------------
 # Statusline Style
 # -----------------
 [status]
-overall = { fg = "white", bg = "darkgray" }
+overall = { fg = "#d4be98", bg = "#32302f" }
 sep_left = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 perm_type = { fg = "blue" }
@@ -65,20 +61,20 @@ perm_sep = { fg = "white" }
 # Confirm Style
 # --------------
 [confirm]
-border = { fg = "magenta", bg = "darkgray" }
-title = { fg = "magenta", bg = "darkgray" }
+border = { fg = "magenta", bg = "#32302f" }
+title = { fg = "magenta", bg = "#32302f" }
 
 # ------------
 # Input Style
 # ------------
 [input]
-border = { fg = "magenta", bg = "darkgray" }
+border = { fg = "magenta", bg = "#32302f" }
 
 # -----------
 # Task Style
 # -----------
 [tasks]
-border = { fg = "green", bg = "darkgray" }
+border = { fg = "green", bg = "#32302f" }
 
 # ----------------
 # File Type Rules
@@ -125,7 +121,7 @@ files = [
   { name = ".bashrc", text = "", fg = "green" },
   { name = ".dockerignore", text = "󰡨", fg = "blue" },
   { name = ".ds_store", text = "", fg = "#928374" },
-  { name = ".editorconfig", text = "", fg = "white" },
+  { name = ".editorconfig", text = "", fg = "#928374" },
   { name = ".env", text = "", fg = "yellow" },
   { name = ".eslintignore", text = "", fg = "magenta" },
   { name = ".eslintrc", text = "", fg = "magenta" },
@@ -134,7 +130,7 @@ files = [
   { name = ".gitignore", text = "", fg = "#e78a4e" },
   { name = ".gitlab-ci.yml", text = "", fg = "#e78a4e" },
   { name = ".gitmodules", text = "", fg = "#e78a4e" },
-  { name = ".gtkrc-2.0", text = "", fg = "white" },
+  { name = ".gtkrc-2.0", text = "", fg = "#928374" },
   { name = ".gvimrc", text = "", fg = "green" },
   { name = ".luaurc", text = "", fg = "blue" },
   { name = ".mailmap", text = "󰊢", fg = "#928374" },
@@ -156,7 +152,7 @@ files = [
 
   # Project & Build Files
   { name = "brewfile", text = "", fg = "red" },
-  { name = "bspwmrc", text = "", fg = "gray" },
+  { name = "bspwmrc", text = "", fg = "#928374" },
   { name = "build", text = "", fg = "green" },
   { name = "build.gradle", text = "", fg = "blue" },
   { name = "build.zig.zon", text = "", fg = "#e78a4e" },
@@ -189,8 +185,8 @@ files = [
   { name = "dockerfile", text = "󰡨", fg = "blue" },
   { name = "ext_typoscript_setup.txt", text = "", fg = "#e78a4e" },
   { name = "favicon.ico", text = "", fg = "green" },
-  { name = "fp-info-cache", text = "", fg = "white" },
-  { name = "fp-lib-table", text = "", fg = "white" },
+  { name = "fp-info-cache", text = "", fg = "#928374" },
+  { name = "fp-lib-table", text = "", fg = "#928374" },
   { name = "FreeCAD.conf", text = "", fg = "red" },
   { name = "gemfile$", text = "", fg = "red" },
   { name = "groovy", text = "", fg = "blue" },
@@ -198,14 +194,14 @@ files = [
   { name = "gruntfile.coffee", text = "", fg = "#e78a4e" },
   { name = "gruntfile.js", text = "", fg = "#e78a4e" },
   { name = "gruntfile.ts", text = "", fg = "#e78a4e" },
-  { name = "gtkrc", text = "", fg = "white" },
+  { name = "gtkrc", text = "", fg = "#928374" },
   { name = "gulpfile.babel.js", text = "", fg = "red" },
   { name = "gulpfile.coffee", text = "", fg = "red" },
   { name = "gulpfile.js", text = "", fg = "red" },
   { name = "gulpfile.ts", text = "", fg = "red" },
-  { name = "hyprland.conf", text = "", fg = "cyan" },
-  { name = "i3blocks.conf", text = "", fg = "white" },
-  { name = "i3status.conf", text = "", fg = "white" },
+  { name = "hyprland.conf", text = "", fg = "blue" },
+  { name = "i3blocks.conf", text = "", fg = "#928374" },
+  { name = "i3status.conf", text = "", fg = "#928374" },
   { name = "kalgebrarc", text = "", fg = "blue" },
   { name = "kdeglobals", text = "", fg = "blue" },
   { name = "kdenlive-layoutsrc", text = "", fg = "blue" },
@@ -225,8 +221,8 @@ files = [
   { name = "py.typed", text = "", fg = "yellow" },
   { name = "QtProject.conf", text = "", fg = "green" },
   { name = "svelte.config.js", text = "", fg = "#e78a4e" },
-  { name = "sxhkdrc", text = "", fg = "gray" },
-  { name = "sym-lib-table", text = "", fg = "white" },
+  { name = "sxhkdrc", text = "", fg = "#928374" },
+  { name = "sym-lib-table", text = "", fg = "#928374" },
   { name = "tailwind.config.js", text = "󱏿", fg = "blue" },
   { name = "tailwind.config.mjs", text = "󱏿", fg = "blue" },
   { name = "tailwind.config.ts", text = "󱏿", fg = "blue" },
@@ -268,7 +264,7 @@ exts = [
   { name = "mov", text = "", fg = "#e78a4e" },
   { name = "mp4", text = "", fg = "#e78a4e" },
   { name = "mkv", text = "", fg = "#e78a4e" },
-  { name = "mts", text = "", fg = "blue" },
+  { name = "mts", text = "", fg = "#e78a4e" },
   { name = "webm", text = "", fg = "#e78a4e" },
 
   # Image Files
@@ -278,7 +274,7 @@ exts = [
   { name = "ico", text = "", fg = "green" },
   { name = "jxl", text = "", fg = "magenta" },
   { name = "jpeg", text = "", fg = "magenta" },
-  { name = "jpg", text = "", fg = "red" },
+  { name = "jpg", text = "", fg = "magenta" },
   { name = "png", text = "", fg = "magenta" },
   { name = "webp", text = "", fg = "magenta" },
   { name = "xcf", text = "", fg = "#928374" },
@@ -319,7 +315,7 @@ exts = [
   { name = "config.ru", text = "", fg = "red" },
   { name = "cpp", text = "", fg = "blue" },
   { name = "cppm", text = "", fg = "blue" },
-  { name = "cr", text = "", fg = "white" },
+  { name = "cr", text = "", fg = "#928374" },
   { name = "cs", text = "󰌛", fg = "green" },
   { name = "csh", text = "", fg = "#928374" },
   { name = "cshtml", text = "󱦗", fg = "magenta" },
@@ -343,7 +339,7 @@ exts = [
   { name = "f#", text = "", fg = "blue" },
   { name = "f90", text = "󱈚", fg = "magenta" },
   { name = "fish", text = "", fg = "#928374" },
-  { name = "fnl", text = "", fg = "white" },
+  { name = "fnl", text = "", fg = "#928374" },
   { name = "fs", text = "", fg = "blue" },
   { name = "fsi", text = "", fg = "blue" },
   { name = "fsscript", text = "", fg = "blue" },
@@ -355,7 +351,7 @@ exts = [
   { name = "gql", text = "", fg = "magenta" },
   { name = "graphql", text = "", fg = "magenta" },
   { name = "h", text = "", fg = "magenta" },
-  { name = "haml", text = "", fg = "white" },
+  { name = "haml", text = "", fg = "#928374" },
   { name = "hbs", text = "", fg = "#e78a4e" },
   { name = "heex", text = "", fg = "magenta" },
   { name = "hex", text = "", fg = "blue" },
@@ -367,7 +363,7 @@ exts = [
   { name = "html", text = "", fg = "#e78a4e" },
   { name = "hx", text = "", fg = "#e78a4e" },
   { name = "hxx", text = "", fg = "magenta" },
-  { name = "ino", text = "", fg = "cyan" },
+  { name = "ino", text = "", fg = "blue" },
   { name = "ipynb", text = "", fg = "blue" },
   { name = "ixx", text = "", fg = "blue" },
   { name = "java", text = "", fg = "red" },
@@ -415,7 +411,7 @@ exts = [
   { name = "sbt", text = "", fg = "red" },
   { name = "scad", text = "", fg = "yellow" },
   { name = "scala", text = "", fg = "red" },
-  { name = "scm", text = "󰘧", fg = "white" },
+  { name = "scm", text = "󰘧", fg = "#928374" },
   { name = "scss", text = "", fg = "red" },
   { name = "sh", text = "", fg = "#928374" },
   { name = "sig", text = "λ", fg = "#e78a4e" },
@@ -424,14 +420,14 @@ exts = [
   { name = "sln", text = "", fg = "magenta" },
   { name = "slvs", text = "󰻫", fg = "green" },
   { name = "sml", text = "λ", fg = "#e78a4e" },
-  { name = "sol", text = "", fg = "white" },
+  { name = "sol", text = "", fg = "#928374" },
   { name = "spec.js", text = "", fg = "green" },
   { name = "spec.jsx", text = "", fg = "blue" },
   { name = "spec.ts", text = "", fg = "blue" },
   { name = "spec.tsx", text = "", fg = "blue" },
-  { name = "sql", text = "", fg = "white" },
-  { name = "sqlite", text = "", fg = "white" },
-  { name = "sqlite3", text = "", fg = "white" },
+  { name = "sql", text = "", fg = "#928374" },
+  { name = "sqlite", text = "", fg = "#928374" },
+  { name = "sqlite3", text = "", fg = "#928374" },
   { name = "styl", text = "", fg = "green" },
   { name = "sublime", text = "", fg = "#e78a4e" },
   { name = "sv", text = "󰍛", fg = "green" },
@@ -471,17 +467,17 @@ exts = [
   # Documents & Markup Files
   { name = "doc", text = "󰈬", fg = "blue" },
   { name = "docx", text = "󰈬", fg = "blue" },
-  { name = "markdown", text = "", fg = "white" },
-  { name = "md", text = "", fg = "white" },
+  { name = "markdown", text = "", fg = "#928374" },
+  { name = "md", text = "", fg = "#928374" },
   { name = "mdx", text = "", fg = "blue" },
   { name = "pdf", text = "", fg = "red" },
   { name = "ppt", text = "󰈧", fg = "#e78a4e" },
   { name = "txt", text = "󰈙", fg = "green" },
-  { name = "license", text = "", fg = "red" },
-  { name = "info", text = "", fg = "white" },
+  { name = "license", text = "", fg = "green" },
+  { name = "info", text = "", fg = "#928374" },
   { name = "bib", text = "󱉟", fg = "green" },
-  { name = "nfo", text = "", fg = "white" },
-  { name = "org", text = "", fg = "cyan" },
+  { name = "nfo", text = "", fg = "#928374" },
+  { name = "org", text = "", fg = "blue" },
   { name = "csv", text = "", fg = "green" },
   { name = "xls", text = "󰈛", fg = "green" },
   { name = "xlsx", text = "󰈛", fg = "green" },
@@ -489,7 +485,7 @@ exts = [
   # Configuration & Data Files
   { name = "cfg", text = "", fg = "#928374" },
   { name = "conf", text = "", fg = "#928374" },
-  { name = "dconf", text = "", fg = "white" },
+  { name = "dconf", text = "", fg = "#928374" },
   { name = "desktop", text = "", fg = "magenta" },
   { name = "env", text = "", fg = "yellow" },
   { name = "ini", text = "", fg = "#928374" },
@@ -505,14 +501,14 @@ exts = [
   { name = "dxf", text = "󰻫", fg = "green" },
   { name = "f3d", text = "󰻫", fg = "green" },
   { name = "glb", text = "", fg = "yellow" },
-  { name = "kicad_dru", text = "", fg = "white" },
-  { name = "kicad_mod", text = "", fg = "white" },
-  { name = "kicad_pcb", text = "", fg = "white" },
-  { name = "kicad_prl", text = "", fg = "white" },
-  { name = "kicad_pro", text = "", fg = "white" },
-  { name = "kicad_sch", text = "", fg = "white" },
-  { name = "kicad_sym", text = "", fg = "white" },
-  { name = "kicad_wks", text = "", fg = "white" },
+  { name = "kicad_dru", text = "", fg = "#928374" },
+  { name = "kicad_mod", text = "", fg = "#928374" },
+  { name = "kicad_pcb", text = "", fg = "#928374" },
+  { name = "kicad_prl", text = "", fg = "#928374" },
+  { name = "kicad_pro", text = "", fg = "#928374" },
+  { name = "kicad_sch", text = "", fg = "#928374" },
+  { name = "kicad_sym", text = "", fg = "#928374" },
+  { name = "kicad_wks", text = "", fg = "#928374" },
   { name = "skp", text = "󰻫", fg = "green" },
   { name = "sldasm", text = "󰻫", fg = "green" },
   { name = "sldprt", text = "󰻫", fg = "green" },
@@ -524,11 +520,11 @@ exts = [
   { name = "wrz", text = "󰆧", fg = "#928374" },
 
   # Fonts
-  { name = "eot", text = "", fg = "white" },
-  { name = "otf", text = "", fg = "white" },
-  { name = "ttf", text = "", fg = "white" },
-  { name = "woff", text = "", fg = "white" },
-  { name = "woff2", text = "", fg = "white" },
+  { name = "eot", text = "", fg = "#928374" },
+  { name = "otf", text = "", fg = "#928374" },
+  { name = "ttf", text = "", fg = "#928374" },
+  { name = "woff", text = "", fg = "#928374" },
+  { name = "woff2", text = "", fg = "#928374" },
 
   # Subtitles
   { name = "ass", text = "󰨖", fg = "yellow" },
@@ -536,7 +532,7 @@ exts = [
   { name = "ssa", text = "󰨖", fg = "yellow" },
 
   # Binary / Executable Files
-  { name = "a", text = "", fg = "white" },
+  { name = "a", text = "", fg = "#928374" },
   { name = "bin", text = "", fg = "red" },
   { name = "dll", text = "", fg = "#e78a4e" },
   { name = "exe", text = "", fg = "red" },
@@ -549,27 +545,26 @@ exts = [
   { name = "apk", text = "", fg = "green" },
   { name = "asc", text = "󰦝", fg = "#928374" },
   { name = "app", text = "", fg = "red" },
-  { name = "cache", text = "", fg = "white" },
+  { name = "cache", text = "", fg = "#928374" },
   { name = "cbl", text = "⚙", fg = "blue" },
   { name = "cast", text = "", fg = "#e78a4e" },
   { name = "cp", text = "", fg = "blue" },
-  { name = "crdownload", text = "", fg = "cyan" },
-  { name = "download", text = "", fg = "cyan" },
+  { name = "crdownload", text = "", fg = "blue" },
+  { name = "download", text = "", fg = "blue" },
   { name = "dropbox", text = "", fg = "blue" },
-  { name = "dump", text = "", fg = "white" },
-  { name = "import", text = "", fg = "white" },
-  { name = "jwmrc", text = "", fg = "blue" },
+  { name = "dump", text = "", fg = "#928374" },
+  { name = "import", text = "", fg = "#928374" },
   { name = "kbx", text = "󰯄", fg = "#928374" },
   { name = "kdb", text = "", fg = "green" },
   { name = "kdbx", text = "", fg = "green" },
-  { name = "ko", text = "", fg = "white" },
+  { name = "ko", text = "", fg = "#928374" },
   { name = "magnet", text = "", fg = "red" },
   { name = "md5", text = "󰕥", fg = "magenta" },
   { name = "mo", text = "∞", fg = "magenta" },
   { name = "mpp", text = "", fg = "blue" },
   { name = "msf", text = "", fg = "blue" },
-  { name = "nu", text = ">", fg = "cyan" },
-  { name = "part", text = "", fg = "cyan" },
+  { name = "nu", text = ">", fg = "blue" },
+  { name = "part", text = "", fg = "blue" },
   { name = "patch", text = "", fg = "#928374" },
   { name = "pck", text = "", fg = "#928374" },
   { name = "pub", text = "󰷖", fg = "yellow" },
