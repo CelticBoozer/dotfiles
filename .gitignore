@@ -35,6 +35,7 @@
 !.config/swayidle/
 !.config/swaylock/
 !.config/swaync/
+!.config/swayosd/
 !.config/sworkstyle/
 !.config/tatuin/
 .config/tatuin/settings.toml
@@ -42,6 +43,7 @@
 .config/termusic/*.db
 .config/termusic/*.log
 .config/termusic/themes/
+!.config/tewi/
 !.config/udiskie/
 !.config/user-dirs.dirs
 !.config/user-dirs.locale
