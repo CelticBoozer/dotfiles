@@ -7,4 +7,4 @@ program_options:
 notifications:
   timeout: 1.5
   device_mounted: 5
-  device_unmounted: true
+  device_unmounted: -1

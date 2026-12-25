@@ -16,8 +16,8 @@
 
 body {
   /* font, change to '' for default discord font */
-  --font: "Hack"; /* change to '' for default discord font */
-  --code-font: "Hack"; /* change to '' for default discord font */
+  --font: "JetBrains Mono"; /* change to '' for default discord font */
+  --code-font: "JetBrains Mono"; /* change to '' for default discord font */
   font-weight: 300; /* text font weight. 300 is light, 400 is normal. DOES NOT AFFECT BOLD TEXT */
   letter-spacing: -0.05ch; /* decreases letter spacing for better readability. recommended on monospace fonts.*/
 
@@ -25,11 +25,11 @@ body {
   --gap: 12px; /* spacing between panels */
   --divider-thickness: 4px; /* thickness of unread messages divider and highlighted message borders */
   --border-thickness: 2px; /* thickness of borders around main panels. DOES NOT AFFECT OTHER BORDERS */
-  --border-hover-transition: 0.2s ease; /* transition for borders when hovered */
+  --border-hover-transition: 0s !important; /* instant terminal-like feel */
 
   /* animation/transition options */
   --animations: on; /* off: disable animations/transitions, on: enable animations/transitions */
-  --list-item-transition: 0.2s ease; /* transition for list items */
+  --list-item-transition: 0s !important; /* transition for list items */
   --dms-icon-svg-transition: 0.4s ease; /* transition for the dms icon */
 
   /* top bar options */
@@ -99,27 +99,31 @@ body {
 
   /* text colors */
   --text-0: var(--bg-4); /* text on colored elements */
-  --text-1: oklch(0.8106 0.0567 81.23); /* other normally white text */
-  --text-2: oklch(0.8385 0.0563 81.25); /* headings and important text */
-  --text-3: oklch(0.6903 0.0346 76.31); /* normal text */
-  --text-4: oklch(0.6192 0.0286 67.26); /* icon buttons and channels */
-  --text-5: oklch(
-    0.5505 0.0234 62.57
-  ); /* muted channels/chats and timestamps */
+  --text-1: #d4be98; /* other normally white text */
+  --text-2: #d4be98; /* headings and important text */
+  --text-3: #d4be98; /* normal text */
+  --text-4: #928374; /* icon buttons and channels */
+  --text-5: #928374; /* muted channels/chats and timestamps */
 
   /* background and dark colors */
-  --bg-1: oklch(0.4818 0.0181 61.04); /* dark buttons when clicked */
-  --bg-2: oklch(0.411 0.0115 51.87); /* dark buttons */
-  --bg-3: oklch(0.3441 0.0066 48.52); /* spacing, secondary elements */
-  --bg-4: oklch(0.3109 0.0034 48.62); /* main background color */
-  --hover: oklch(
-    0.4481 0.0143 59.29 / 0.1
+  --bg-1: #928374; /* dark buttons when clicked */
+  --bg-2: #504945; /* dark buttons */
+  --bg-3: #3c3836; /* spacing, secondary elements */
+  --bg-4: #32302f; /* main background color */
+  --hover: color-mix(
+    in srgb,
+    #928374,
+    transparent 90%
   ); /* channels and buttons when hovered */
-  --active: oklch(
-    0.4481 0.0143 59.29 / 0.2
+  --active: color-mix(
+    in srgb,
+    #928374,
+    transparent 80%
   ); /* channels and buttons when clicked or selected */
-  --active-2: oklch(
-    0.4481 0.0143 59.29 / 0.3
+  --active-2: color-mix(
+    in srgb,
+    #928374,
+    transparent 70%
   ); /* extra state for transparent buttons */
   --message-hover: var(--hover); /* messages when hovered */
 
@@ -134,22 +138,22 @@ body {
   ); /* stuff that's normally red like mute/deafen buttons */
   --mention: linear-gradient(
     to right,
-    color-mix(in hsl, var(--accent-2), transparent 90%) 40%,
+    color-mix(in srgb, var(--accent-2), transparent 90%) 40%,
     transparent
   ); /* background of messages that mention you */
   --mention-hover: linear-gradient(
     to right,
-    color-mix(in hsl, var(--accent-2), transparent 95%) 40%,
+    color-mix(in srgb, var(--accent-2), transparent 95%) 40%,
     transparent
   ); /* background of messages that mention you when hovered */
   --reply: linear-gradient(
     to right,
-    color-mix(in hsl, var(--text-3), transparent 90%) 40%,
+    color-mix(in srgb, var(--text-3), transparent 90%) 40%,
     transparent
   ); /* background of messages that reply to you */
   --reply-hover: linear-gradient(
     to right,
-    color-mix(in hsl, var(--text-3), transparent 95%) 40%,
+    color-mix(in srgb, var(--text-3), transparent 95%) 40%,
     transparent
   ); /* background of messages that reply to you when hovered */
 
@@ -164,21 +168,66 @@ body {
   --border-light: var(--hover); /* general light border color */
   --border: var(--active); /* general normal border color */
   --border-hover: var(--accent-2); /* border color of panels when hovered */
-  --button-border: hsl(
-    220,
-    0%,
-    100%,
-    0.1
+  --button-border: color-mix(
+    in srgb,
+    #ffffff,
+    transparent 90%
   ); /* neutral border color of buttons */
 
   /* base colors */
-  --red: oklch(0.6768 0.1615 25.42);
+  --red: #ea6962;
 
-  --green: oklch(0.7478 0.1066 116.53);
+  --green: #a9b665;
 
-  --blue: oklch(0.7128 0.0546 179.19);
+  --blue: #7daea3;
 
-  --yellow: oklch(0.7558 0.1133 77.04);
+  --aqua: #7daea3;
 
-  --orange: oklch(0.7208 0.1362 51.78);
+  --purple: #d3869b;
+
+  --green-alt: #89b482;
+
+  --gray: #928374;
+
+  --yellow: #d8a657;
+
+  --orange: #e78a4e;
 }
+
+/* Advanced TUI Refinements */
+
+/* TUI Blocky Scrollbar */
+::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-4) !important;
+  border-left: 1px solid var(--bg-3) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-2) !important;
+  border-radius: 0px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange) !important;
+}
+
+/* UI Cleaning: Hide Nitro tab, Gift button, and Sticker button */
+[aria-label="Send a gift"],
+[aria-label="Open sticker picker"],
+[aria-label="Open GIF picker"],
+a[href="/nitro"] {
+  display: none !important;
+}
+
+/* Strict square corners across popups & tooltips */
+*,
+*::before,
+*::after {
+  border-radius: 0px !important;
+}
+

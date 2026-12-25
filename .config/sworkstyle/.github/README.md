@@ -1,6 +1,20 @@
 # sworkstyle
 
-[sworkstyle](https://github.com/Lyr-7D1h/swayest_workstyle/) - a beautiful project
-that maps workspace and icons of programs that are located on it.
+[sworkstyle](https://github.com/Lyr-7D1h/swayest_workstyle/) - A beautiful
+utility that maps window titles and application IDs to Nerd Font glyphs
+for workspace status bars.
 
 ![sworkstyle](sworkstyle.png "sworkstyle")
+
+## Categories
+
+- **JetBrains IDEs**: Idea, DataGrip
+- **Browsers**: Firefox, Chrome, Chromium, Private & PiP modes
+- **Communication**: Telegram, Element, Vesktop, Discord
+- **Terminals & Editors**: Neovim, Vim, Yazi, Kitty
+- **System & Monitoring**: Btop, Nmtui, Pulsemixer
+- **Development & Tools**: Deno, Postman
+- **Media & Entertainment**: Spotube, MPV, VLC, Steam
+- **Productivity & Office**: Obsidian, Zathura, LibreOffice suite
+- **Graphics & Audio**: Krita, Gimp, EasyEffects
+- **Security**: KeePassXC

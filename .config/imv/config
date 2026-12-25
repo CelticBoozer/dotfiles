@@ -15,7 +15,6 @@ initial_pan               = 50 50
 # ------------------
 # File & Navigation
 # ------------------
-recursively               = true
 loop_input                = true
 list_files_at_exit        = false
 

@@ -13,7 +13,6 @@ export XDG_STATE_HOME="$HOME/.local/state"
 export XDG_DATA_HOME="$HOME/.local/share"
 
 # Other settings
-export ARCHFLAGS="-arch x86_64"
 export RIPGREP_CONFIG_PATH="${HOME}/.ripgreprc"
 export FZF_DEFAULT_OPTS_FILE="${HOME}/.fzfrc"
 export DIFFPROG="nvim -d"

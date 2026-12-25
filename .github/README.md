@@ -36,12 +36,13 @@ use it. I also tried to configure all programs in the same color palette.
 - :wrench: Modular configuration.
 - :keyboard: Keyboard orientation.
 - :window: SwayWM.
-- :heart_eyes: Beautiful wallpapers.
+- :heart_eyes: Beautiful wallpapers ([waypaper](https://github.com/anandbaraik/waypaper/)).
 - :floppy_disk: TUI where it possible.
 - :bell: Notification Center.
 - :sound: Volume and brightness OSD.
 - :lock: Idle and lock apps.
 - :gear: Custom scripts and hooks for automation.
+- :robot: AI tools integrated (Claude Code, [freellmapi](https://github.com/vinhjaxt/free-llm-api)).
 - Various other tweaks...
 
 ## :brain: Core system info
@@ -55,7 +56,9 @@ use it. I also tried to configure all programs in the same color palette.
 - App Launcher: [rofi](https://github.com/lbonn/rofi/)
 - File Manager: [yazi](https://github.com/sxyazi/yazi/)
 - Browser: [Firefox developer edition](https://www.mozilla.org/en-US/firefox/developer/)
+- Music Player: [termusic](https://github.com/tramhao/termusic)
 - Notification Manager: [swaync](https://github.com/ErikReider/SwayNotificationCenter/)
+- Font: [Inter](https://rsms.me/inter/)
 - Colorscheme: [Gruvbox-material](https://github.com/sainnhe/gruvbox-material/)
 
 ## :computer: Whole system info
@@ -77,15 +80,18 @@ All the info about my setup.
 | **AUR helper**           | [paru](https://github.com/Morganamilo/paru/) [:gear:](../.config/paru/)                                                                                                   |
 | **Display manager**      | [greetd](https://sr.ht/~kennylevinsen/greetd/) (with [tuigreet](https://github.com/apognu/tuigreet/) [:gear:](../.system-config-backup/greetd/))                          |
 | **Window manager**       | [SwayWM](https://github.com/swaywm/sway/) [:gear:](../.config/sway/)                                                                                                      |
+| **Workspace styler**     | [sworkstyle](https://github.com/L-as/sworkstyle) [:gear:](../.config/sworkstyle/)                                                                                         |
 | **Notification daemon**  | [swaync](https://github.com/ErikReider/SwayNotificationCenter/) [:gear:](../.config/swaync/)    [mako](https://github.com/emersion/mako/) [:hourglass:](../.config/mako/) |
-| **Popup daemon**         | [swayosd](https://github.com/ErikReider/SwayOSD/)                                                                                                                         |
+| **Popup daemon**         | [swayosd](https://github.com/ErikReider/SwayOSD/) [:gear:](../.config/swayosd/)                                                                                          |
 | **Bar**                  | [waybar](https://github.com/Alexays/Waybar/) [:gear:](../.config/waybar/)                                                                                                 |
 | **Audio daemon**         | [pipewire](https://github.com/PipeWire/pipewire/) [:gear:](../.config/pipewire/)                                                                                          |
+| **Display configuration**| [kanshi](https://sr.ht/~emersion/kanshi/) [:gear:](../.config/kanshi/)                                                                                                    |
+| **Removable media**      | [udiskie](https://github.com/coldfix/udiskie/) [:gear:](../.config/udiskie/)                                                                                              |
 | **Application launcher** | [rofi](https://github.com/lbonn/rofi/) [:gear:](../.config/rofi/)                                                                                                         |
 | **Clipboard manager**    | [wl-clipboard](https://github.com/bugaevc/wl-clipboard/) (with [cliphist](https://github.com/sentriz/cliphist/))                                                          |
 | **Lock screen**          | [swaylock](https://github.com/jirutka/swaylock-effects/) [:gear:](../.config/swaylock/)                                                                                   |
 | **Idle timeout**         | [swayidle](https://github.com/hyprwm/hypridle/) [:gear:](../.config/swayidle/)                                                                                            |
-| **Screenshot tool**      | [swappy](https://github.com/jtheoof/swappy/) [:gear:](../.config/swayidle/) (with [grim](https://sr.ht/~emersion/grim/))                                                  |
+| **Screenshot tool**      | [swappy](https://github.com/jtheoof/swappy/) [:gear:](../.config/swappy/) (with [grim](https://sr.ht/~emersion/grim/))                                                  |
 
 ### :shell: Shell and CLI/TUI software
 
@@ -106,11 +112,15 @@ All the info about my setup.
 | **Fuzzy word finder**   | [ripgrep](https://github.com/BurntSushi/ripgrep/) [:gear:](../.ripgreprc)                                                                                                             |
 | **Cheat sheet tool**    | [navi](https://github.com/denisidoro/navi)                                                                                                                                            |
 | **Git TUI**             | [lazygit](https://github.com/jesseduffield/lazygit/) [:gear:](../.config/lazygit/)                                                                                                    |
-| **Docker TUI**          | [lazydocker](https://github.com/jesseduffield/lazydocker/)                                                                                                                            |
+| **Docker TUI**          | [lazydocker](https://github.com/jesseduffield/lazydocker/) [:gear:](../.config/lazydocker/)                                                                                            |
+| **Database TUI**        | [lazysql](https://github.com/jorgerojas26/lazysql/) [:gear:](../.config/lazysql/)                                                                                                     |
+| **Journal TUI**         | [lazyjournal](https://github.com/pterm/lazyjournal) [:gear:](../.config/lazyjournal/)                                                                                                 |
+| **Systemd TUI**         | [sysz](https://github.com/alajmo/sysz) [:gear:](../.config/sysz/)                                                                                                                     |
 | **Trash CLI**           | [glib2](https://archlinux.org/packages/core/x86_64/glib2) (gio trash)                                                                                                                 |
 | **System monitor**      | [btop](https://github.com/aristocratos/btop/) [:gear:](../.config/btop/)                                                                                                              |
 | **Pulse audio control** | [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer/) [:gear:](../.config/pulsemixer.cfg)                                                                                       |
-| **Torrent client**      | [stig](https://github.com/rndusr/stig)                                                                                                                                                |
+| **Music player**        | [termusic](https://github.com/tramhao/termusic) [:gear:](../.config/termusic/)                                                                                                        |
+| **Torrent client**      | [tewi](https://github.com/reallfqq/tewi) [:gear:](../.config/tewi/)                                                                                                                  |
 | **Task manager**        | [tatuin](https://github.com/panter-dsd/tatuin) [:gear:](../.config/tatuin/)                                                                                                           |
 
 ### :window: GUI software
@@ -128,16 +138,19 @@ All the info about my setup.
 | **Office apps**      | [LibreOffice](https://www.libreoffice.org/)                                                                 |
 | **Password manager** | [KeePassXC](https://github.com/keepassxreboot/keepassxc/)                                                   |
 | **Java IDE**         | [Intellij IDEA](https://www.jetbrains.com/idea/) [:gear:](../.ideavimrc)                                    |
+| **RGB control**      | [OpenRGB](https://openrgb.org/) [:gear:](../.config/OpenRGB/)                                               |
+| **AI Desktop**       | [freellmapi](https://github.com/vinhjaxt/free-llm-api)                                                      |
 
 ### :paintbrush: Appearance
 
 | Entry            | App                                                                                                           |
 | ---------------- | ------------------------------------------------------------------------------------------------------------- |
 | **Colorscheme**  | [Gruvbox-material](https://github.com/sainnhe/gruvbox-material/) (material soft)                              |
-| **Fonts**        | [JetBrainsMono](https://www.jetbrains.com/es-es/lp/mono/) and [Hack](https://github.com/source-foundry/Hack/) |
+| **Fonts**        | [Inter](https://rsms.me/inter/), [JetBrainsMono](https://www.jetbrains.com/es-es/lp/mono/) and [Hack](https://github.com/source-foundry/Hack/) |
 | **Icon theme**   | [Gruvbox-Material-Dark](https://github.com/TheGreatMcPain/gruvbox-material-gtk/)                              |
 | **Cursor theme** | [Gruvbox Dark](https://gitlab.com/cursors/simp1e/)                                                            |
 | **Wallpappers**  | [Aenami's](https://www.instagram.com/aenami.art/) art works [:gear:](../.wallpaper/)                          |
+| **Wallpaper manager** | [waypaper](https://github.com/anandbaraik/waypaper/) [:gear:](../.config/waypaper/)                        |
 
 ## :rocket: Dotfiles installation
 

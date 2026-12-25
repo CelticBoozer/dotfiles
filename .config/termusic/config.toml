@@ -1,0 +1,17 @@
+[music_directory]
+path = "/home/celtic/Music"
+
+[general]
+theme = "Gruvbox-Dark"
+
+[player]
+backend = "rusty"
+volume = 100
+speed = 10
+gapless = true
+use_mediacontrols = true
+
+[player.remember_position]
+music = "no"
+podcast = "yes"
+

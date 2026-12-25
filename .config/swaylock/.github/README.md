@@ -1,7 +1,8 @@
 # swaylock
 
-[swaylock](https://github.com/swaywm/swaylock/) is a screen locker for the SwayWM.
-It locks the screen, requiring the to enter password to unlock it.
+[swaylock](https://github.com/swaywm/swaylock/) is a screen locker for the
+SwayWM. It locks the screen, requiring the user to enter their password to
+unlock.
 
 Unfortunately, the original project doesn't support screenshots and dimming.
 That's why I chose [swaylock-effect](https://github.com/mortie/swaylock-effects/),

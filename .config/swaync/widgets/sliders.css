@@ -4,9 +4,9 @@
 
 /* Root variables */
 :root {
-  --slider-bg: rgb(80, 73, 69);
-  --slider-track: rgb(60, 56, 54);
-  --slider-fill: rgb(91, 83, 77);
+  --slider-bg: #504945; /* bg2 */
+  --slider-track: #3c3836; /* bg1 */
+  --slider-fill: #7daea3; /* aqua */
 }
 
 /* Style the overall slider background */

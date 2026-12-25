@@ -58,13 +58,10 @@ gvfs-mtp
 imv
 inetutils
 intel-ucode
+inter-font
 iw
 jdk-openjdk
-jdk11-openjdk
-jdk17-openjdk
 jdk21-openjdk
-jdk8-openjdk
-jre8-openjdk
 kanshi
 kdeconnect
 keepassxc
@@ -93,10 +90,12 @@ man-db
 man-pages
 maven
 mdadm
+mpd
 mpv
 msmtp-mta
 mtpfs
 nano
+nautilus
 navi
 neovim
 net-tools
@@ -109,7 +108,6 @@ npm
 ntfs-3g
 obs-studio
 obsidian
-ollama
 openrgb
 openssh
 pacman-contrib
@@ -134,8 +132,8 @@ python-pipx
 python-pymupdf
 python-pystray
 python-requests
+python-service-identity
 python-shtab
-qbittorrent
 qemu-desktop
 rate-mirrors
 reflector
@@ -149,7 +147,6 @@ shfmt
 sof-firmware
 sqlfluff
 steam
-strawberry
 sudo
 swappy
 sway
@@ -157,12 +154,12 @@ sway-contrib
 swaybg
 swayidle
 swaync
+syncplay
 telegram-desktop
 termusic
 texinfo
 tlp-rdw
 tlpui
-transmission-cli
 tree
 tree-sitter-cli
 ttf-dejavu
@@ -186,7 +183,6 @@ webkitgtk-6.0
 wget
 which
 wipe
-wireguard-tools
 wireplumber
 wl-clipboard
 wlsunset

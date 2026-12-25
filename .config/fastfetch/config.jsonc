@@ -199,13 +199,6 @@
       "format": "go {~2}",
     },
     {
-      "type": "command",
-      "keyIcon": "",
-      "key": "│{#red}│ {icon}  Zig       │{$4}│{#keys}│{$2}",
-      "text": "zig version",
-      "format": "zig {}",
-    },
-    {
       "type": "editor",
       "key": "│{#red}│ {icon}  Editor    │{$4}│{#keys}│{$2}",
     },

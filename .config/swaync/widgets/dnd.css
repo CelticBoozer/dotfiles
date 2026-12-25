@@ -4,11 +4,11 @@
 :root {
   --dnd-label-margin: 8px;
   --dnd-label-size: 1.1rem;
-  --dnd-switch-bg: rgb(80, 73, 69);
-  --dnd-switch-hover: rgb(102, 92, 84);
-  --dnd-switch-checked-bg: rgb(231, 138, 78);
-  --dnd-thumb-bg: rgb(212, 190, 152);
-  --dnd-thumb-checked-bg: rgb(37, 36, 35);
+  --dnd-switch-bg: #504945; /* bg2 */
+  --dnd-switch-hover: #928374; /* gray */
+  --dnd-switch-checked-bg: #e78a4e; /* orange */
+  --dnd-thumb-bg: #d4be98; /* fg */
+  --dnd-thumb-checked-bg: #252423; /* bg-hard */
   --dnd-border-radius: 12px;
 }
 
@@ -49,6 +49,6 @@
 }
 
 /* Thumb when checked */
-.widget-dnd swiLtch:checked slider {
+.widget-dnd switch:checked slider {
   background-color: var(--dnd-thumb-checked-bg);
 }

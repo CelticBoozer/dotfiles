@@ -15,22 +15,26 @@ save="$3"
 path="$4"
 out="$5"
 
-cmd="yazi"
-termcmd="${TERMCMD:-kitty --title 'termfilechooser'}"
-
 if [ "$save" = "1" ]; then
     # save a file
+    title="Save File"
     set -- --chooser-file="$out" "$path"
 elif [ "$directory" = "1" ]; then
     # upload files from a directory
+    title="Select Directory"
     set -- --chooser-file="$out" --cwd-file="$out"".1" "$path"
 elif [ "$multiple" = "1" ]; then
     # upload multiple files
+    title="Open Files"
     set -- --chooser-file="$out" "$path"
 else
     # upload only 1 file
+    title="Open File"
     set -- --chooser-file="$out" "$path"
 fi
+
+cmd="yazi"
+termcmd="${TERMCMD:-kitty --title '$title'}"
 
 command="$termcmd $cmd"
 for arg in "$@"; do
