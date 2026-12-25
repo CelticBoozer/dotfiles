@@ -1,0 +1,40 @@
+window#osd {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 1px solid #504945;
+  background: rgba(37, 36, 35, 0.8);
+}
+
+#container {
+  margin: 16px;
+}
+
+image,
+label {
+  color: #d4be98;
+  font-family: "JetBrains Mono";
+}
+
+progressbar,
+segmentedprogress {
+  min-height: 6px;
+  border-radius: 999px;
+  background: transparent;
+  border: none;
+}
+
+trough,
+segment {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: #3c3836;
+}
+
+progress,
+segment.active {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: #7daea3;
+}
