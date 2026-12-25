@@ -38,6 +38,10 @@
 !.config/sworkstyle/
 !.config/tatuin/
 .config/tatuin/settings.toml
+!.config/termusic/
+.config/termusic/*.db
+.config/termusic/*.log
+.config/termusic/themes/
 !.config/udiskie/
 !.config/user-dirs.dirs
 !.config/user-dirs.locale
