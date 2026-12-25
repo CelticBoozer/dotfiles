@@ -19,6 +19,9 @@
 !.config/kitty/
 !.config/lazydocker/
 !.config/lazygit/
+!.config/lazysql/
+.config/lazysql/history/
+.config/lazysql/saved_queries/
 !.config/mako/
 !.config/mimeapps.list
 !.config/mpv/
@@ -53,6 +56,8 @@
 !.config/vesktop/settings/settings.json
 !.config/vesktop/themes/
 !.config/waybar/
+!.config/waypaper/
+!.config/waypaper/.github/
 !.config/wob/
 !.config/wireplumber/
 !.config/wireplumber/.github/
