@@ -1,0 +1,58 @@
+# lazysql configuration
+# Docs: https://github.com/jorgerojas26/lazysql
+
+# Database connections are intentionally not defined here. This file is
+# committed to the repo, so no credentials live in it. Add connections
+# in-app (F1 Save in the connection dialog): lazysql writes them to a
+# local .lazysql.toml found by walking up from the working directory.
+# A local file that defines [[database]] replaces this file's list, so
+# the global config stays clean. ~/.lazysql.toml is git-ignored.
+
+# Gruvbox Dark preset, with critical colors pinned to the kitty
+# palette (Gruvbox Material Dark Soft) so a terminal palette change
+# cannot break the look. See STYLE.md. Keys follow the preset names in
+# app/theme_presets.go.
+[theme]
+Preset = "gruvbox-dark"
+
+[theme.Colors]
+# backgrounds and chrome
+PrimitiveBackground = "#32302f"
+ContrastBackground = "#3c3836"
+MoreContrastBackground = "#504945"
+Border = "#d4be98"
+Title = "#d4be98"
+PrimaryText = "#d4be98"
+SecondaryText = "#d8a657"
+TertiaryText = "#a9b665"
+ContrastSecondaryText = "#32302f"
+Error = "#ea6962"
+
+# autocompletion
+AutocompleteBackground = "#3c3836"
+AutocompleteText = "#d4be98"
+AutocompleteSelected = "#7daea3"
+AutocompleteDescription = "#928374"
+AutocompleteSeparator = "#928374"
+
+# SQL syntax
+SQLKeyword = "#ea6962"
+SQLString = "#89b482"
+SQLNumber = "#d3869b"
+SQLComment = "#928374"
+SQLFunction = "#a9b665"
+SQLOperator = "#e78a4e"
+SQLType = "#d8a657"
+SQLBoolean = "#d3869b"
+SQLParameter = "#7daea3"
+
+# JSON viewer
+JSONKey = "#7daea3"
+JSONString = "#89b482"
+JSONBoolean = "#e78a4e"
+JSONNull = "#928374"
+JSONNumber = "#d3869b"
+
+[application]
+DefaultPageSize = 100
+max_query_rows = 1000
