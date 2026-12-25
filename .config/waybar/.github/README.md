@@ -45,6 +45,7 @@ Some plugins have an intended behavior when you click on them with the mouse.
   - Left-click to run the sysz.
 - backlight:
   - Wheel to change the brightness of the monitor.
+  - Left-click to open waypaper for wallpaper management.
 - notification:
   - Left-click to run the SwayNC panel.
   - Right-click to enter the do-not-disturb-mode.

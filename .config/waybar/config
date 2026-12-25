@@ -201,7 +201,8 @@
       "󰃞",
       "󰃟",
       "󰃠"
-    ]
+    ],
+    "on-click": "waypaper"
   },
 
   "battery": {
