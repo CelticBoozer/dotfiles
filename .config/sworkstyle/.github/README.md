@@ -1,12 +1,17 @@
-# sworkstyle
+# 📏 sworkstyle
 
 [sworkstyle](https://github.com/Lyr-7D1h/swayest_workstyle/) - A beautiful
 utility that maps window titles and application IDs to Nerd Font glyphs
 for workspace status bars.
 
-![sworkstyle](sworkstyle.png "sworkstyle")
+![sworkstyle](assets/sworkstyle.png "sworkstyle")
+<!-- If missing: ![sworkstyle](assets/placeholder.png "Placeholder: Screenshot of sworkstyle") -->
 
-## Categories
+## ⚙️ Configuration
+
+The configuration is located in [`../config.toml`](../config.toml).
+
+## ⌨️ Categories
 
 - **JetBrains IDEs**: Idea, DataGrip
 - **Browsers**: Firefox, Chrome, Chromium, Private & PiP modes

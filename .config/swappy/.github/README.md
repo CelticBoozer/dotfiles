@@ -1,15 +1,21 @@
-# Swappy
+# ✂️ Swappy
 
-[Swappy](https://github.com/jtheoof/swappy/) is a great, Wayland native snapshot
-and editor tool. It works with [grim](https://github.com/emersion/grim/).
+[Swappy](https://github.com/jtheoof/swappy/) is a Wayland-native snapshot and
+annotation tool for region and window screenshots.
 
-You can run it via the hotkeys:
+![Swappy](swappy.png "Swappy Annotation Tool")
 
-- `Print Screen` - select a screen region.
-- `Win + Print Screen` - screenshot of the current window.
-- `Win + Shift + Print Screen` - screenshot of the entire screen.
+## ⚙️ Configuration
 
-NOTE: If you save a screenshot, it is automatically saved named by the timestamp
-to the `$HOME/.screenshot/` directory.
+The configuration file is located in [`config`](../config).
 
-![swappy](swappy.png "swappy")
+Key adjustments:
+- **Output**: Auto-saves timestamped snapshots to `$HOME/.screenshot/`.
+
+## ⌨️ Hotkeys
+
+| Function | Hotkey |
+| --- | --- |
+| Select Region Screenshot | `Print Screen` |
+| Window Screenshot | `Win + Print Screen` |
+| Fullscreen Screenshot | `Win + Shift + Print Screen` |

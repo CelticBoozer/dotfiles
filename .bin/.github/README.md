@@ -1,24 +1,31 @@
-# Scripts
+# 🏷️ Scripts
 
 This directory contains scripts that allow me to automate some of my work.
 
-- **backup-configs.sh** - copies the configuration files in .system-config-backup,
-  which are not in $XDG_CONFIG but in other places like /etc. The script is
-  automatically started by the pacman hook 95-backup-configs.hook. This script
-  requires your customization: change **celtic** to **<your_user_name>**.
-- **check-pacnew.sh** - searches for .pacnew files and reports if any are
-  present. It is started automatically by the pacman hook 94-check-pacnew.hook.
-- **cliphist-rofi.sh** - allows me to control clipboard history with rofi.
-- **initial-installation.sh** - performs the initial installation and
-  configuration of the system. Before running it, you need to copy this repo to
-  the $HOME, install arch linux, git and have internet access. This script
-  requires your customization: change **celtic** to **<your_user_name>**.
-- **maintenance.sh** - performs some frequent maintenance tasks on my system.
-  zsh alias - maint.
-- **random-background.sh (legacy)** - randomly changes the wallpaper every five
-  minutes. Replaced by waypaper.
-- **update-electron-symlinks.sh** - automatically started by the pacman hook
-  93-electron.hook to create missing and remove unnecessary symlinks for each
-  version of electron on the file with the necessary flags.
-- **upgrade-system.sh** - updates all packages, removes unnecessary ones and
-  updates all sub-modules. zsh alias - sysupg.
+![Scripts](assets/placeholder.png "Placeholder: Scripts overview")
+<!-- ![Scripts](assets/scripts.png "Scripts") -->
+
+## ⚙️ Configuration
+
+The scripts are located in the [root `.bin/` directory](../../.bin/).
+
+Key scripts included:
+- **backup-configs.sh**: Copies configuration files to
+  [`.system-config-backup`](../../.system-config-backup/) that are not in
+  `$XDG_CONFIG` (e.g., `/etc`). Triggered by pacman hook.
+- **check-pacnew.sh**: Searches for `.pacnew` files and reports findings.
+- **cliphist-rofi.sh**: Clipboard history management via `rofi`.
+- **initial-installation.sh**: Performs initial system installation and
+  configuration. Requires customization of the username.
+- **maintenance.sh**: Performs frequent maintenance tasks. Alias: `maint`.
+- **update-electron-symlinks.sh**: Manages Electron symlinks for different
+  versions. Triggered by pacman hook.
+- **upgrade-system.sh**: Updates all packages, removes orphans, and updates
+  submodules. Alias: `sysupg`.
+
+## ⌨️ Hotkeys
+
+| Function | Hotkey |
+| --- | --- |
+| Maintain System | `maint` |
+| Upgrade System | `sysupg` |

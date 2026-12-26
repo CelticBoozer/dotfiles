@@ -1,10 +1,14 @@
-# neofetch
+# 🏷️ neofetch
 
-Neofetch is a command-line tool that displays system information and an ASCII
-logo of your Linux distribution or operating system in the terminal.
+Neofetch is a classic command-line system information tool displaying hardware
+details alongside an ASCII distro logo.
 
-Theme name: acenoster
+<!-- If missing: ![neofetch](assets/placeholder.png "Placeholder: neofetch UI") -->
+![neofetch](assets/neofetch.png "neofetch interface")
 
-Theme [repo](https://github.com/Chick2D/neofetch-themes/)
+## ⚙️ Configuration
 
-![neofetch](neofetch.png "neofetch")
+- **Theme**: Uses the `acenoster` theme from the Chick2D/neofetch-themes
+  repository.
+- **Replacement**: Mostly superseded by `fastfetch` for enhanced modularity and
+  speed.

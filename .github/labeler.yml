@@ -1,0 +1,24 @@
+config:
+  - any: [".config/sway/**/*"]
+    label: "component: sway"
+config:
+  - any: [".config/kitty/**/*"]
+    label: "component: kitty"
+config:
+  - any: [".config/waybar/**/*"]
+    label: "component: waybar"
+config:
+  - any: [".config/nvim/**/*"]
+    label: "component: nvim"
+config:
+  - any: [".zshrc", ".zsh_custom/**/*"]
+    label: "component: zsh"
+scripts:
+  - any: [".bin/**/*"]
+    label: "type: script"
+docs:
+  - any: ["**/*.md", ".github/assets/**/*"]
+    label: "type: documentation"
+ci:
+  - any: [".github/workflows/**/*"]
+    label: "type: ci"

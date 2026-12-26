@@ -1,15 +1,17 @@
-# Tatuin
+# 🏷️ Tatuin
 
-[Tatuin](https://github.com/panter-dsd/tatuin) is a simple, fast and pretty
-TUI task aggregator.
-I'm using it to manage my tasks in todoist.
+[Tatuin](https://github.com/panter-dsd/tatuin) is a fast, terminal-based task
+aggregator used for managing Todoist tasks.
 
-My config contains only theme, that I took from [here](https://github.com/panter-dsd/tatuin/tree/master/assets/themes).
-Please, after the installation, create a new settings.toml file and add the
-following lines:
+<!-- If missing: ![Tatuin](assets/placeholder.png "Placeholder: Tatuin UI") -->
+![Tatuin](assets/tatuin.png "Tatuin interface")
 
-`theme = "gruvbox-material-dark"`
+## ⚙️ Configuration
 
-Also do not forget to connect your todoist account to tatuin.
+Set the theme in the configuration file:
 
-![tatuin](tatuin.png "Tatuin")
+```toml
+theme = "gruvbox-material-dark"
+```
+
+Remember to authenticate your Todoist account after installation.

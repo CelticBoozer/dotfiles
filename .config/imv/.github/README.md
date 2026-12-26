@@ -1,11 +1,13 @@
-# imv
+# 🖼️ imv
 
-[imv](https://sr.ht/~exec64/imv/) is a command line image viewer.
+[imv](https://sr.ht/~exec64/imv/) is a command-line image viewer designed for
+Wayland environments.
 
-The main advantages are:
+## Features
 
-- Vim-like hotkeys.
-- High performance.
+- Vim-like keybindings for navigation.
+- High performance and lightweight.
 - Native Wayland support.
 
-![imv](imv.png "imv")
+![imv](assets/imv.png "imv")
+<!-- Placeholder: imv image viewer -->

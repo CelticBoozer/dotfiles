@@ -1,21 +1,20 @@
-# Vesktop
+# 💬 Vesktop
 
 [Vesktop](https://github.com/Vencord/Vesktop) is a custom desktop client for
-[Discord](https://discordapp.com/). Feature rich, with a focus on
+[Discord](https://discordapp.com/). It is feature-rich, with a focus on
 customization (plugins, themes, etc.) and performance.
 
-## Theme
+![Vesktop](assets/vesktop.png "Vesktop")
+<!-- If missing: ![Vesktop](assets/placeholder.png "Placeholder: Screenshot of Vesktop") -->
 
-As a main theme, I use [system24](https://github.com/refact0r/system24), a
-TUI-like theme focused on readability. It is customized with the
-`gruvbox-material-dark-soft` palette and uses the JetBrains Mono font family,
-following the repository's `STYLE.md` guidelines.
+## ⚙️ Configuration
 
-Advanced TUI refinements include:
-- **Blocky Scrollbars:** Zero-radius scrollbars using the Gruvbox palette.
-- **Minimalist UI:** Nitro tabs, gift buttons, and sticker buttons are hidden.
-- **Geometric Design:** Global `border-radius: 0px` for a strict terminal feel.
-- **Performance & Privacy:** Hardware acceleration enabled, WebRTC IP leaks
-  prevented, and splash screens/shadows disabled for an "instant" feel.
+The configuration is located in [`../settings.json`](../settings.json).
 
-![Screenshot](../.github/assets/full.png)
+Key adjustments:
+
+- **Theme**: Uses [system24](https://github.com/refact0r/system24), customized with
+  the `gruvbox-material-dark-soft` palette and JetBrains Mono font family.
+- **UI**: Minimalist interface with hidden Nitro, gift, and sticker buttons.
+- **Performance**: Hardware acceleration enabled, WebRTC IP leaks prevented, and
+  splash screens/shadows disabled.
