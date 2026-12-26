@@ -1,16 +1,22 @@
-# SwayNC
+# 🔔 SwayNC
 
 [SwayNC](https://github.com/ErikReider/SwayNotificationCenter/) is a
-notification center and daemon designed specifically for the Sway window
-manager and other Wayland-based environments. It's pretty lightweight, fast,
-and functional. Its main advantage is the availability of a full-fledged
-notification center.
+notification center and daemon designed for Wayland compositors.
 
-> As an alternative to SwayNC you can use my configuration for
-  [mako](https://github.com/CelticBoozer/dotfiles/tree/master/.config/mako/).
+![SwayNC Notification](notification.png "SwayNC Notification")
 
-![SwayNC notification](notification.png "Notification example")
+![SwayNC Center](notification-center.png "SwayNC Notification Center")
 
-To execute swaync use hotkey `Win+n`.
+## ⚙️ Configuration
 
-![SwayNC notification-center](notification-center.png "Notification center")
+The configuration files are located in [`config.json`](../config.json) and
+[`style.css`](../style.css).
+
+Key adjustments:
+- **Notification Daemon**: Replaces mako with full interactive center.
+
+## ⌨️ Hotkeys
+
+| Function | Hotkey |
+| --- | --- |
+| Toggle Notification Center | `Win + n` |

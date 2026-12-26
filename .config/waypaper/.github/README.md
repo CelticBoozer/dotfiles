@@ -1,7 +1,10 @@
-# waypaper
+# 🖼️ Waypaper
 
 [waypaper](https://github.com/anandbaraik/waypaper) is a GUI wallpaper manager
 for Wayland.
+
+![Waypaper](assets/waypaper.png "Waypaper")
+<!-- Placeholder: waypaper manager -->
 
 ## Usage
 
@@ -14,6 +17,4 @@ for Wayland.
 
 - **Slideshow**: Set to 5 minutes in `config.ini` to match the legacy script.
 - **Backend**: Uses `swaybg`.
-- **Folder**: `~/.wallpaper` — reads wallpapers from Aenami's collection
-  (see `../.wallpaper/`).
-- **Style**: Follows STYLE.md (minimal, Gruvbox-integrated).
+- **Folder**: `~/.wallpaper` — reads wallpapers from Aenami's collection.

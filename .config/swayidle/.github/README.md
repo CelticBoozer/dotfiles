@@ -1,9 +1,15 @@
-# swayidle
+# 💤 Swayidle
 
-[swayidle](https://github.com/swaywm/swayidle/) is a daemon for managing idle
-states in the SwayWM. It allows defining actions that trigger after a set
-period of inactivity, such as locking the screen, dimming the display, or
-suspending the system.
+[Swayidle](https://github.com/swaywm/swayidle/) is an idle management daemon for
+Wayland compositors, handling screen locking and system sleep.
 
-I define swaylock after 15 minutes of inactivity and suspend after 30 minutes
-as actions.
+## ⚙️ Configuration
+
+The configuration file is located in [`config`](../config).
+
+Key adjustments:
+- **Timeouts**: Locks screen after 15 minutes and suspends after 30 minutes.
+
+## 🔗 See Also
+
+- [[../../swaylock/.github/README.md|Swaylock]] - Screen locker for Wayland

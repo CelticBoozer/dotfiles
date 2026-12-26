@@ -1,14 +1,18 @@
-# wob
+# 📊 Wob
 
-[wob](https://github.com/francma/wob/) overlay volume/backlight/progress/anything
-bar for wlroots. It's fast and lightweight, but it doesn't support keystroke
-events, only volume and brightness changes. So I stopped using it and switched
-to SwayOSD. However, you can still use my configuration for wob.
+[Wob](https://github.com/francma/wob/) is a lightweight overlay volume and
+backlight bar for wlroots-based compositors. Superseded by SwayOSD but kept
+as an alternative configuration.
 
-![wob](wob.png "wob")
+![Wob](wob.png "Wob Progress Overlay")
 
-> [SwayOSD](https://github.com/ErikReider/SwayOSD/) provides on-screen display
-  (OSD) notifications for various events, f.e. volume and brightness changes,
-  Caps Lock status changes etc.
+## ⚙️ Configuration
 
-![swayosd](swayosd.png "SwayOSD")
+The configuration file is located in [`wob.ini`](../wob.ini).
+
+Key adjustments:
+- **Style**: Custom progress bar themed with Gruvbox Material Dark Soft.
+
+## 🔗 See Also
+
+- [[../../swayosd/.github/README.md|SwayOSD]] - GTK-based OSD service

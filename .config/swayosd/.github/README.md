@@ -1,13 +1,11 @@
-# SwayOSD
+# 🎚️ SwayOSD
 
-GTK-based OSD for volume, brightness, and caps-lock, themed with Gruvbox
-Material.
+[SwayOSD](https://github.com/ErikReider/SwayOSD/) is a GTK-based OSD service
+providing visual indicators for volume, brightness, and caps-lock status.
 
-## Theme
+## ⚙️ Configuration
 
-The theme follows [[STYLE.md]] guidelines:
-- **Colors**: Gruvbox Material Dark Soft.
-- **Font**: JetBrains Mono.
+The style configuration is located in [`style.css`](../style.css).
 
 | Element | Color | Role |
 | --- | --- | --- |

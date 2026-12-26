@@ -1,11 +1,14 @@
-# kanshi
+# 🖥️ Kanshi
 
-I use [kanshi](https://sr.ht/~emersion/kanshi/) for convenient multi-screen
-operation and easy switching in case of configuration changes.
+[Kanshi](https://sr.ht/~emersion/kanshi/) is a dynamic display output management
+tool for Wayland compositors. It automatically adjusts output configurations
+when monitors are plugged or unplugged.
 
-It currently works in two modes.
+![Kanshi](kanshi.png "Kanshi display profiles")
 
-![kanshi](kanshi.png "kanshi modes")
+## ⚙️ Configuration
 
-> I suppose that you should fully customize this program for yourself, taking
-  into account the convenient position of external monitors and their names.
+The configuration file is located in [`config`](../config).
+
+Key adjustments:
+- **Profiles**: Automatic multi-screen arrangement and resolution switching.

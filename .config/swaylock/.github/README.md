@@ -1,14 +1,24 @@
-# swaylock
+# 🔒 Swaylock
 
-[swaylock](https://github.com/swaywm/swaylock/) is a screen locker for the
-SwayWM. It locks the screen, requiring the user to enter their password to
-unlock.
+[swaylock-effects](https://github.com/jirutka/swaylock-effects/) is an enhanced
+screen locker for Wayland supporting effects like blur, screenshots, and
+custom indicators, themed with Gruvbox Material.
 
-Unfortunately, the original project doesn't support screenshots and dimming.
-That's why I chose [swaylock-effect](https://github.com/mortie/swaylock-effects/),
-however this project was abandoned by the author, so I'm using a
-[supported fork](https://github.com/jirutka/swaylock-effects/).
+![Swaylock](swaylock.png "Swaylock Screen Locker")
 
-To execute swaylock use hotkey `Win+Esc`.
+## ⚙️ Configuration
 
-![swaylock](swaylock.png "swaylock")
+The configuration file is located in [`config`](../config).
+
+Key adjustments:
+- **Effects**: Uses advanced screenshot and dimming effects.
+
+## ⌨️ Hotkeys
+
+| Function | Hotkey |
+| --- | --- |
+| Lock Screen | `Win + Esc` |
+
+## 🔗 See Also
+
+- [[../../swayidle/.github/README.md|Swayidle]] - Idle management daemon

@@ -1,11 +1,16 @@
-# xdg-desktop-portal-termfilechooser
+# 📁 xdg-desktop-portal-termfilechooser
 
-[xdg-desktop-portal-termfilechooser] is an XDG desktop portal backend
-that handles file open/save dialogs using a terminal file manager
-([yazi](../../yazi/.github/README.md)) inside a terminal emulator
-([kitty](../../kitty/.github/README.md)).
+[xdg-desktop-portal-termfilechooser] is an XDG desktop portal backend that
+handles file open/save dialogs using a terminal file manager
+([[../../yazi/.github/README.md|yazi]]) inside a terminal emulator
+([[../../kitty/.github/README.md|kitty]]).
 
-## Files
+![termfilechooser](assets/termfilechooser.png "termfilechooser")
+<!-- If missing: ![termfilechooser](assets/placeholder.png "Placeholder: Screenshot of termfilechooser") -->
+
+## ⚙️ Configuration
+
+The configuration is located in [`../config`](../config).
 
 - `config`: Portal behavior (`open_mode = suggested`, `save_mode = suggested`).
 - `yazi-wrapper.sh`: Shell wrapper translating portal requests into yazi
