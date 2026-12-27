@@ -46,6 +46,7 @@
 .config/termusic/*.db
 .config/termusic/*.log
 .config/termusic/themes/
+!.config/systemd/
 !.config/tewi/
 !.config/udiskie/
 !.config/user-dirs.dirs

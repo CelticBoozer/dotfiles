@@ -11,6 +11,8 @@ highlighting, Git integration, and paging support.
 The configuration file is located in [`../config`](../config).
 
 Key adjustments:
+
+- **Theme**: Custom `Gruvbox Material Dark`.
 - **Formatting**: Line numbers, Git change markers, and headers enabled.
 - **Tabs**: Expanded to two spaces with squeezed empty lines.
 

@@ -1,0 +1,12 @@
+[Unit]
+Description=Transmission BitTorrent Daemon (user)
+Wants=network-online.target
+After=network-online.target
+Documentation=man:transmission-daemon(1)
+
+[Service]
+ExecStart=/usr/bin/transmission-daemon -f
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
