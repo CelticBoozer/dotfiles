@@ -2,14 +2,12 @@
 
 This directory contains scripts that allow me to automate some of my work.
 
-![Scripts](assets/placeholder.png "Placeholder: Scripts overview")
-<!-- ![Scripts](assets/scripts.png "Scripts") -->
-
 ## ⚙️ Configuration
 
 The scripts are located in the [root `.bin/` directory](../../.bin/).
 
 Key scripts included:
+
 - **backup-configs.sh**: Copies configuration files to
   [`.system-config-backup`](../../.system-config-backup/) that are not in
   `$XDG_CONFIG` (e.g., `/etc`). Triggered by pacman hook.

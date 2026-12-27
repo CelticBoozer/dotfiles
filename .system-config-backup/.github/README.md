@@ -5,9 +5,6 @@ located in the home directory, along with lists of installed packages. These
 backups ensure that system-wide configurations (like those in `/etc`) are
 tracked alongside user dotfiles.
 
-![System Config Backups](assets/placeholder.png "Placeholder: Backup structure")
-<!-- ![System Config Backups](assets/backups.png "Backups") -->
-
 ## ⚙️ Configuration
 
 The backup files are maintained by scripts in [`.bin/`](../../.bin/).

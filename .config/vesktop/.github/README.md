@@ -4,7 +4,7 @@
 [Discord](https://discordapp.com/). It is feature-rich, with a focus on
 customization (plugins, themes, etc.) and performance.
 
-![Vesktop](assets/full.webp "Vesktop")
+![Vesktop](assets/vesktop.webp "Vesktop")
 
 ## ⚙️ Configuration
 

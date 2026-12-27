@@ -36,14 +36,14 @@ TUI applications are used without loss of functionality.
 - ⌨️ Keyboard-driven workflow.
 - 🪟 SwayWM window manager.
 - 🖼️ Beautiful wallpapers via
-  [waypaper](https://github.com/anandbaraik/waypaper/).
+  [waypaper](https://github.com/anufrievroman/waypaper).
 - 💾 TUI applications wherever possible.
 - 🔔 Notification Center via SwayNC.
 - 🔊 Volume and brightness OSD via SwayOSD.
 - 🔒 Idle timeout and lock screen management.
 - 🤖 Automated custom scripts and hooks.
 - 🧠 AI tools integrated (Claude Code,
-  [freellmapi](https://github.com/vinhjaxt/free-llm-api)).
+  [freellmapi](https://github.com/tashfeenahmed/freellmapi)).
 
 ## 🧠 Core system info
 

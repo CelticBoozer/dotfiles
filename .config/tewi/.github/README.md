@@ -1,6 +1,6 @@
 # 📥 Tewi
 
-[tewi](https://github.com/matmar29/tewi) is a text-based interface for
+[tewi](https://github.com/anlar/tewi) is a text-based interface for
 BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent).
 
 ![Tewi](assets/tewi.webp "Tewi")

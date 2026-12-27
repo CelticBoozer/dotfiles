@@ -7,8 +7,7 @@ written in Rust, featuring async I/O and a vim-like navigation model.
 
 ## ⚙️ Configuration
 
-The configuration files are located in [`../yazi.toml`](../yazi.toml) and
-[`../keymap.toml`](../keymap.toml).
+The configuration files are located in [`../yazi.toml`](../yazi.toml).
 
 Key adjustments:
 

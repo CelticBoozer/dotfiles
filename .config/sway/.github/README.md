@@ -10,7 +10,7 @@ high customizability, and minimalism.
 ## ⚙️ Configuration
 
 Instead of configuring the entire window manager in a single file, a modular
-configuration approach is used, located in [`.config/sway/`](../sway/).
+configuration approach is used, located in [`.config/sway/`](../).
 
 Files list:
 

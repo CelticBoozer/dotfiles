@@ -74,3 +74,10 @@ mimeapps
 soundcard
 stig
 tatuin
+distro
+touchpads
+Spotube
+journalctl
+Termusic
+Tewi
+Waypaper

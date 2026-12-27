@@ -1,6 +1,6 @@
 # 🖼️ Waypaper
 
-[waypaper](https://github.com/anandbaraik/waypaper) is a GUI wallpaper manager
+[waypaper](https://github.com/anufrievroman/waypaper) is a GUI wallpaper manager
 for Wayland.
 
 ![Waypaper](assets/waypaper.webp "Waypaper")

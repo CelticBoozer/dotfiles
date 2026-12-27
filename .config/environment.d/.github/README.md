@@ -8,9 +8,10 @@ Edit the file, then log out and back in for the changes to take effect.
 
 ## ⚙️ Configuration
 
-The configuration is located in [`../env.conf`](../env.conf).
+The configuration is located in [`../envvars.conf`](../envvars.conf).
 
 Key adjustments:
+
 - **`EDITOR` / `VISUAL`**: `nvim`, for CLI tools like `git`.
 - **`_JAVA_AWT_WM_NONREPARENTING`**: Prevents window reparenting issues.
 - **`QT_QPA_PLATFORMTHEME`**: Uses GTK3 dialogs and icons.
