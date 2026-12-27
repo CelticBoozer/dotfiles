@@ -3,8 +3,7 @@
 Neofetch is a classic command-line system information tool displaying hardware
 details alongside an ASCII distro logo.
 
-<!-- If missing: ![neofetch](assets/placeholder.png "Placeholder: neofetch UI") -->
-![neofetch](assets/neofetch.png "neofetch interface")
+![neofetch](assets/neofetch.webp "neofetch interface")
 
 ## ⚙️ Configuration
 

@@ -5,12 +5,11 @@ very limited in functionality. [Waybar](https://github.com/Alexays/Waybar/) is
 chosen as an advanced alternative that offers extensive customization options.
 It is styled to match the vim-airline plugin aesthetic.
 
-![Waybar](assets/placeholder.png "Placeholder: Waybar status bar")
-<!-- ![Waybar](waybar.png "Waybar") -->
+![Waybar](assets/waybar.webp "Placeholder: Waybar status bar")
 
 ## ⚙️ Configuration
 
-The configuration is located in [`.config/waybar/`](../waybar/). Most modules
+The configuration is located in [`.config/waybar/`](../). Most modules
 used are standard and documented in the official Waybar documentation. Below is
 a list of custom modules used:
 

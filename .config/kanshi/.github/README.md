@@ -4,7 +4,7 @@
 tool for Wayland compositors. It automatically adjusts output configurations
 when monitors are plugged or unplugged.
 
-![Kanshi](kanshi.png "Kanshi display profiles")
+![Kanshi](assets/kanshi.webp "Kanshi display profiles")
 
 ## ⚙️ Configuration
 

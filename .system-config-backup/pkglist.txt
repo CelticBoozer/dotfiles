@@ -160,6 +160,7 @@ termusic
 texinfo
 tlp-rdw
 tlpui
+transmission-cli
 tree
 tree-sitter-cli
 ttf-dejavu

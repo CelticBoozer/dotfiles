@@ -4,8 +4,7 @@
 utility that maps window titles and application IDs to Nerd Font glyphs
 for workspace status bars.
 
-![sworkstyle](assets/sworkstyle.png "sworkstyle")
-<!-- If missing: ![sworkstyle](assets/placeholder.png "Placeholder: Screenshot of sworkstyle") -->
+![sworkstyle](assets/sworkstyle.webp "sworkstyle")
 
 ## ⚙️ Configuration
 

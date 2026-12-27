@@ -3,15 +3,14 @@
 lazydocker is a simple terminal UI for Docker and docker-compose, providing an
 efficient way to manage containers, images, volumes, and networks.
 
-<!-- If missing: ![lazydocker](assets/placeholder.png 
-"Placeholder: lazydocker UI") -->
-![lazydocker](assets/lazydocker.png "lazydocker interface")
+![lazydocker](assets/lazydocker.webp "lazydocker interface")
 
 ## ⚙️ Configuration
 
 The configuration is located in [`config.yml`](../config.yml).
 
 Key adjustments:
+
 - **Interface**: Clean, focused layout for container management.
 
 ## ⌨️ Hotkeys

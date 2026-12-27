@@ -46,6 +46,11 @@
 .config/termusic/*.db
 .config/termusic/*.log
 .config/termusic/themes/
+!.config/systemd/
+!.config/transmission-daemon/
+.config/transmission-daemon/*
+!.config/transmission-daemon/settings.json
+!.config/transmission-daemon/bandwidth-groups.json
 !.config/tewi/
 !.config/udiskie/
 !.config/user-dirs.dirs

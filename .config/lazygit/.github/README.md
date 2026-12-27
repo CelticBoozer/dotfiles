@@ -3,8 +3,7 @@
 lazygit is a simple terminal UI for git commands, offering a fast and easy way
 to perform git operations.
 
-<!-- If missing: ![lazygit](assets/placeholder.png "Placeholder: lazygit UI") -->
-![lazygit](assets/full.png "lazygit interface")
+![lazygit](assets/full.webp "lazygit interface")
 
 ## ⚙️ Configuration
 

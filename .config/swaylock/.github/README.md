@@ -4,7 +4,7 @@
 screen locker for Wayland supporting effects like blur, screenshots, and
 custom indicators, themed with Gruvbox Material.
 
-![Swaylock](swaylock.png "Swaylock Screen Locker")
+![Swaylock](assets/swaylock.webp "Swaylock Screen Locker")
 
 ## ⚙️ Configuration
 

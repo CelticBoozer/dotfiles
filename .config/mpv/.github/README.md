@@ -8,12 +8,12 @@ scriptable features.
 The standard interface is enhanced with [scripts](https://github.com/Samillion/ModernZ)
 to provide a modern user experience.
 
-![mpv](assets/mpv.jpg "mpv")
-<!-- Placeholder: mpv player modern interface -->
+![mpv](assets/mpv.webp "mpv")
 
 ## ⚙️ Configuration
 
 The configuration is located in [`../`](../).
 
 Key adjustments:
+
 - **UI**: ModernZ scripts applied.

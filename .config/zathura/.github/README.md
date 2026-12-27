@@ -4,8 +4,7 @@
 viewer for Linux that operates in the terminal and uses a minimalist,
 keyboard-driven interface.
 
-![zathura](assets/zathura-full.png "zathura full view")
-<!-- Placeholder: zathura document viewer -->
+![zathura](assets/zathura-full.webp "zathura full view")
 
 ## ⚙️ Configuration
 

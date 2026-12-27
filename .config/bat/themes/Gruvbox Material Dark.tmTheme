@@ -21,6 +21,10 @@
           <string>#3c3836</string>
           <key>selection</key>
           <string>#504945</string>
+          <key>gutter</key>
+          <string>#32302f</string>
+          <key>gutterForeground</key>
+          <string>#928374</string>
         </dict>
       </dict>
       <dict>

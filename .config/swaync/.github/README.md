@@ -3,9 +3,9 @@
 [SwayNC](https://github.com/ErikReider/SwayNotificationCenter/) is a
 notification center and daemon designed for Wayland compositors.
 
-![SwayNC Notification](notification.png "SwayNC Notification")
+![SwayNC Notification](assets/notification.webp "SwayNC Notification")
 
-![SwayNC Center](notification-center.png "SwayNC Notification Center")
+![SwayNC Center](assets/notification-center.webp "SwayNC Notification Center")
 
 ## ⚙️ Configuration
 

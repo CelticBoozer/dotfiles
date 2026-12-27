@@ -4,4 +4,4 @@
 daemon. However, at the moment I have given up on mako due to low functionality,
 in particular the lack of a notification center.
 
-![mako](mako.png "mako")
+![mako](assets/mako.webp "mako")

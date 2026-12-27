@@ -6,14 +6,14 @@ display server. It was chosen for its lightweight nature, efficient tiling,
 high customizability, and minimalism.
 
 ![Sway](assets/placeholder.png "Placeholder: Sway workspace with windows")
-<!-- ![Sway](sway-full.png "Sway") -->
 
 ## ⚙️ Configuration
 
 Instead of configuring the entire window manager in a single file, a modular
-configuration approach is used, located in [`.config/sway/`](../sway/).
+configuration approach is used, located in [`.config/sway/`](../).
 
 Files list:
+
 - [`config`](../config): The basic configuration file containing the inclusion
   of all specific files and essential settings.
 - [`config.d/daemons.conf`](../config.d/daemons.conf): Runs necessary background
