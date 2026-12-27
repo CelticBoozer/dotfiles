@@ -9,5 +9,4 @@ Wayland environments.
 - High performance and lightweight.
 - Native Wayland support.
 
-![imv](assets/imv.png "imv")
-<!-- Placeholder: imv image viewer -->
+![imv](assets/imv.webp "imv")

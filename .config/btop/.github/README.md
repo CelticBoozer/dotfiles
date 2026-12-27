@@ -4,7 +4,6 @@
 usage and statistics for processor, memory, disks, network, and processes. It
 features a responsive TUI layout, vim-like controls, and detailed graphs.
 
-<!-- If missing: ![btop](assets/placeholder.png "Placeholder: btop UI") -->
 ![btop](assets/btop.webp "btop interface")
 
 ## ⚙️ Configuration
@@ -12,6 +11,7 @@ features a responsive TUI layout, vim-like controls, and detailed graphs.
 The configuration is located in [`../btop.conf`](../btop.conf).
 
 Key adjustments:
+
 - **Transparency**: `theme_background` is disabled to leverage the terminal's
   background.
 - **Navigation**: Vim-like controls enabled via `vim_keys = true`.

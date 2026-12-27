@@ -3,7 +3,6 @@
 [bat](https://github.com/sharkdp/bat/) is a modern `cat` clone with syntax
 highlighting, Git integration, and paging support.
 
-<!-- If missing: ![bat](assets/placeholder.png "Placeholder: bat UI") -->
 ![bat](assets/bat.webp "bat interface")
 
 ## ⚙️ Configuration

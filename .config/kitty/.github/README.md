@@ -5,8 +5,7 @@ emulator that is extremely customizable. It supports tabs, tiling, and inline
 image previews. It is launched with `Win+Return`, serves as the Waybar `$term`,
 and opens in floating windows when required.
 
-![Kitty](assets/placeholder.png "Placeholder: Kitty terminal")
-<!-- ![Kitty](kitty-full.png "kitty") -->
+![Kitty](assets/kitty-full.webp "kitty")
 
 ## ⚙️ Configuration
 

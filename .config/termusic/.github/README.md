@@ -4,14 +4,14 @@
 music player for Linux that operates in the terminal and uses a minimalist,
 keyboard-driven interface.
 
-![Termusic](assets/termusic.png "Termusic")
-<!-- Placeholder: Termusic TUI interface -->
+![Termusic](assets/termusic.webp "Termusic")
 
 ## ⚙️ Configuration
 
 The configuration is located in [`tui.toml`](../tui.toml).
 
 Key adjustments:
+
 - **Controls**: Optimized for Vim-like keybindings.
 
 ## ⌨️ Hotkeys

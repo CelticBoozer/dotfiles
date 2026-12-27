@@ -3,8 +3,7 @@
 [lazysql](https://github.com/jorgerojas26/lazysql) is a terminal UI for databases,
 acting as the primary client for interacting with PostgreSQL.
 
-<!-- If missing: ![lazysql](assets/placeholder.png "Placeholder: lazysql UI") -->
-![lazysql](assets/lazysql.png "lazysql interface")
+![lazysql](assets/lazysql.webp "lazysql interface")
 
 ## ⚙️ Configuration
 
@@ -14,6 +13,7 @@ Database connections are intentionally omitted to prevent storing credentials.
 Use `F1 Save` in the connection dialog to store connections locally.
 
 Key adjustments:
+
 - **Query Limits**: Default page size set to 100 rows, max query rows set to
   1000.
 

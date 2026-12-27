@@ -5,9 +5,6 @@ handles file open/save dialogs using a terminal file manager
 ([[../../yazi/.github/README.md|yazi]]) inside a terminal emulator
 ([[../../kitty/.github/README.md|kitty]]).
 
-![termfilechooser](assets/termfilechooser.png "termfilechooser")
-<!-- If missing: ![termfilechooser](assets/placeholder.png "Placeholder: Screenshot of termfilechooser") -->
-
 ## ⚙️ Configuration
 
 The configuration is located in [`../config`](../config).

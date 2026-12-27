@@ -6,7 +6,6 @@ chosen as an advanced alternative that offers extensive customization options.
 It is styled to match the vim-airline plugin aesthetic.
 
 ![Waybar](assets/placeholder.png "Placeholder: Waybar status bar")
-<!-- ![Waybar](waybar.png "Waybar") -->
 
 ## ⚙️ Configuration
 

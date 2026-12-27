@@ -9,7 +9,7 @@ Main features of this config:
 - :closed_lock_with_key: Security oriented.
 - :sparkles: Much more...
 
-![start-page](firefox-start.png "Start page")
+![start-page](assets/firefox-start.webp "Start page")
 
 :briefcase: List of extensions:
 
@@ -52,4 +52,4 @@ However, here are some tips for some plugins:
 if possible - disable it.
 - New Tab Override - import start.html as local file.
 
-![firefox-github](firefox-github.png "Github page")
+![firefox-github](assets/firefox-github.webp "Github page")

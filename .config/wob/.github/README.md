@@ -4,7 +4,7 @@
 backlight bar for wlroots-based compositors. Superseded by SwayOSD but kept
 as an alternative configuration.
 
-![Wob](wob.png "Wob Progress Overlay")
+![Wob](assets/wob.webp "Wob Progress Overlay")
 
 ## ⚙️ Configuration
 

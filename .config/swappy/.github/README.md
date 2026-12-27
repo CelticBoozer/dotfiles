@@ -3,7 +3,7 @@
 [Swappy](https://github.com/jtheoof/swappy/) is a Wayland-native snapshot and
 annotation tool for region and window screenshots.
 
-![Swappy](swappy.png "Swappy Annotation Tool")
+![Swappy](assets/swappy.webp "Swappy Annotation Tool")
 
 ## ⚙️ Configuration
 

@@ -5,7 +5,6 @@
 customization (plugins, themes, etc.) and performance.
 
 ![Vesktop](assets/vesktop.png "Vesktop")
-<!-- If missing: ![Vesktop](assets/placeholder.png "Placeholder: Screenshot of Vesktop") -->
 
 ## ⚙️ Configuration
 

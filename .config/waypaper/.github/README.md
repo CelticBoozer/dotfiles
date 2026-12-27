@@ -3,8 +3,7 @@
 [waypaper](https://github.com/anandbaraik/waypaper) is a GUI wallpaper manager
 for Wayland.
 
-![Waypaper](assets/waypaper.png "Waypaper")
-<!-- Placeholder: waypaper manager -->
+![Waypaper](assets/waypaper.webp "Waypaper")
 
 ## Usage
 

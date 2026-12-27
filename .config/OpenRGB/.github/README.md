@@ -5,8 +5,7 @@ RGB lighting control that doesn't depend on manufacturer bloatware. Combined
 with the [Effects Plugin](https://openrgb.org/plugins.html), it manages all
 backlighting.
 
-![OpenRGB](assets/openrgb.png "OpenRGB Effects plugin")
-<!-- Placeholder: OpenRGB lighting interface -->
+![OpenRGB](assets/openrgb.webp "OpenRGB Effects plugin")
 
 ## ⚙️ Configuration
 

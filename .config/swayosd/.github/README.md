@@ -3,6 +3,10 @@
 [SwayOSD](https://github.com/ErikReider/SwayOSD/) is a GTK-based OSD service
 providing visual indicators for volume, brightness, and caps-lock status.
 
+![SwayOSD Volume](assets/swayosd-volume.webp "SwayOSD Volume")
+
+![SwayOSD Caps-lock](assets/swayosd-caps.webp "SwayOSD Caps-lock")
+
 ## ⚙️ Configuration
 
 The style configuration is located in [`style.css`](../style.css).

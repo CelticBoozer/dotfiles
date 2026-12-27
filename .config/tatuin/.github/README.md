@@ -4,7 +4,7 @@
 aggregator used for managing Todoist tasks.
 
 <!-- If missing: ![Tatuin](assets/placeholder.png "Placeholder: Tatuin UI") -->
-![Tatuin](assets/tatuin.png "Tatuin interface")
+![Tatuin](assets/tatuin.webp "Tatuin interface")
 
 ## ⚙️ Configuration
 
